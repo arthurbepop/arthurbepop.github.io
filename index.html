@@ -84,6 +84,18 @@ a{color:#111827}a:hover{color:#1A56DB}
 @keyframes wob{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(-4deg) scale(1.05)}}
 details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
 details[open] .mais{transform:rotate(45deg)}
+@media (max-width:760px){
+header nav a:not(.btn){display:none}
+header nav a.btn{margin-left:0!important}
+#topo{padding-top:48px!important}
+#topo>div[aria-hidden]{position:static!important;order:-1;animation:none!important;transform:scale(.7)}
+#topo>p[aria-hidden]{display:none}
+#ofertas{padding-top:60px!important}
+#ofertas img[src="pilinha.png"]{display:none}
+#ofertas .card>div[aria-hidden]{display:none}
+section div[style*="padding:56px 48px"]{padding:40px 24px!important}
+section div[style*="padding:56px 48px"] img{width:200px!important;height:auto!important;margin:0 auto}
+}
 </style>
 
 </head>
