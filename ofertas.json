@@ -1,0 +1,59 @@
+{
+  "atualizado_em": "2026-12-11",
+  "ofertas": [
+    {
+      "aba": "monitor lg",
+      "nicho": "hardware",
+      "loja": "shopee",
+      "titulo": "monitor gamer lg 24\" ips 144hz",
+      "gancho": "pra aposentar o monitor de 60hz de vez",
+      "prova": "↓ menor preço em 90 dias",
+      "prova_curta": "✓ menor em 90 dias",
+      "preco_antigo": "R$ 783",
+      "preco": "R$ 430",
+      "desconto": "-45%",
+      "imagem": "oferta-monitor.jpg",
+      "alt": "Monitor Gamer LG 24 polegadas IPS Full HD 144Hz",
+      "horario": "agora",
+      "destino_curto": "telegram + whats ✓✓",
+      "cta_texto": "ver no telegram",
+      "cta_url": "https://t.me/doispila"
+    },
+    {
+      "aba": "fone jbl",
+      "nicho": "tecnologia",
+      "loja": "amazon",
+      "titulo": "fone jbl tune 530bt bluetooth",
+      "gancho": "som limpo pro dia inteiro sem gastar muito",
+      "prova": "✓ conferido no histórico",
+      "prova_curta": "✓ conferido no histórico",
+      "preco_antigo": "R$ 395",
+      "preco": "R$ 169",
+      "desconto": "-57%",
+      "imagem": "oferta-fone.jpg",
+      "alt": "Fone de Ouvido JBL On Ear Tune 530BT",
+      "horario": "há 3 min",
+      "destino_curto": "telegram + whats ✓✓",
+      "cta_texto": "ver no telegram",
+      "cta_url": "https://t.me/doispila"
+    },
+    {
+      "aba": "perfume",
+      "nicho": "perfumes",
+      "loja": "mercado livre",
+      "titulo": "natura essencial intenso 100ml",
+      "gancho": "preço de nacional, presença de importado",
+      "prova": "✓ loja oficial verificada",
+      "prova_curta": "✓ loja oficial verificada",
+      "preco_antigo": "R$ 278",
+      "preco": "R$ 114",
+      "desconto": "-59%",
+      "imagem": "oferta-perfume.webp",
+      "alt": "Perfume Natura Essencial Intenso 100ml",
+      "horario": "há 8 min",
+      "destino_curto": "whats perfumes ✓✓",
+      "cta_texto": "ver no whatsapp",
+      "cta_url": "https://bit.ly/doispila-perfumes"
+    }
+  ]
+}

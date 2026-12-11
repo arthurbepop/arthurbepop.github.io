@@ -6,12 +6,22 @@
 <title>dois pila | grupo de ofertas de tecnologia e perfumes no whatsapp e telegram</title>
 <link rel="icon" href="logo.png">
 <link rel="canonical" href="https://doispila.me/">
+<meta name="theme-color" content="#1A56DB">
 <meta name="description" content="dois pila é um grupo de ofertas de tecnologia e perfumes no whatsapp e no telegram. monitores, placas de vídeo, notebooks, celulares, periféricos e perfumes com cupons e erros de preço, todo dia das 7h à meia-noite.">
 <meta property="og:title" content="dois pila | ofertas de tech e perfumes">
 <meta property="og:description" content="as melhores ofertas de tecnologia e perfumes, todo dia, no whatsapp e no telegram. cada pila conferido.">
 <meta property="og:type" content="website">
-
-
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://doispila.me/">
+<meta property="og:image" content="https://doispila.me/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="dois pila: as boas do dia, sem enrolação. ofertas de tecnologia, hardware e perfumes conferidas no histórico.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@doispilaofertas">
+<meta name="twitter:title" content="dois pila | ofertas de tech e perfumes">
+<meta name="twitter:description" content="as melhores ofertas de tecnologia e perfumes, todo dia, no whatsapp e no telegram. cada pila conferido.">
+<meta name="twitter:image" content="https://doispila.me/og-card.png">
 
 <script type="application/ld+json">
 {
@@ -19,10 +29,14 @@
   "@type": "Organization",
   "name": "dois pila",
   "alternateName": ["doispila", "dois pila ofertas"],
+  "url": "https://doispila.me/",
+  "logo": "https://doispila.me/logo.png",
   "description": "grupo de ofertas de tecnologia e perfumes no whatsapp e no telegram, com cupons e erros de preço postados todo dia.",
   "slogan": "cada pila conferido",
   "sameAs": [
     "https://t.me/doispila",
+    "https://www.instagram.com/doispilaofertas/",
+    "https://www.threads.com/@doispilaofertas",
     "https://x.com/doispilaofertas"
   ]
 }
@@ -60,250 +74,2819 @@
     {
       "@type": "Question",
       "name": "onde encontro o dois pila?",
-      "acceptedAnswer": {"@type": "Answer", "text": "no whatsapp (grupo de tech e grupo de perfumes), no telegram em t.me/doispila e no x em @doispilaofertas."}
+      "acceptedAnswer": {"@type": "Answer", "text": "no whatsapp (grupo de tech e grupo de perfumes), no telegram em t.me/doispila e no instagram, threads e x em @doispilaofertas."}
     }
   ]
 }
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@1,62..100,800..900&amp;family=Inter+Tight:wght@600..800&amp;family=Inter:wght@400..700&amp;family=JetBrains+Mono:wght@500..800&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@1,62..100,800..900&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;family=Instrument+Sans:wght@400..700&amp;family=JetBrains+Mono:wght@500..800&amp;display=swap" rel="stylesheet">
+
 <style>
-body{margin:0;background:#F8F6F0}
-.preco{text-transform:none}
-a{color:#111827}a:hover{color:#1A56DB}
-.btn{transition:transform .12s ease,box-shadow .12s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 #111827 !important}
-.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #111827 !important}
-.card{transition:transform .15s ease}
-.card:hover{transform:translate(-3px,-3px)}
-.star{clip-path:polygon(50% 0%,61% 14%,78% 6%,79% 24%,97% 26%,88% 42%,100% 55%,84% 64%,90% 82%,71% 80%,63% 97%,50% 86%,37% 97%,29% 80%,10% 82%,16% 64%,0% 55%,12% 42%,3% 26%,21% 24%,22% 6%,39% 14%)}
-.barcode{background:repeating-linear-gradient(90deg,#111827 0 2px,transparent 2px 4px,#111827 4px 5px,transparent 5px 8px,#111827 8px 11px,transparent 11px 12px)}
+:root{
+  --bg:#F8F6F0;
+  --surface:#FFFFFF;
+  --ink:#0F172A;
+  --ink-2:#1E293B;
+  --muted:#475569;
+  --subtle:#64748B;
+  --blue:#1A56DB;
+  --blue-deep:#123FA6;
+  --blue-soft:#EBF2FF;
+  --orange:#FF5A1F;
+  --yellow:#FACA15;
+  --green:#10B981;
+  --dark:#0B1324;
+  --receipt:#FFFDF6;
+  --border:2px solid #0F172A;
+  --shadow-sm:0 4px 0 #0F172A;
+  --shadow-md:6px 6px 0 #0F172A;
+  --shadow-lg:9px 9px 0 #0F172A;
+  --ease-spring:cubic-bezier(.34,1.56,.64,1);
+  --font-display:'Bricolage Grotesque','Instrument Sans',system-ui,sans-serif;
+  --font-body:'Instrument Sans',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',monospace;
+  --font-stamp:'Archivo',sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{
+  scroll-behavior:smooth;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font-body);
+}
+
+.page{
+  text-transform:lowercase;
+  min-height:100vh;
+  overflow-x:clip;
+}
+
+.bg-cream{
+  background-color:var(--bg);
+  background-image:
+    linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);
+  background-size:28px 28px;
+}
+.bg-dark-grid{
+  background-color:var(--dark);
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:28px 28px;
+  color:#F8FAFC;
+}
+.bg-blue-grid{
+  background-color:var(--blue);
+  background-image:
+    linear-gradient(rgba(255,255,255,.075) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.075) 1px,transparent 1px);
+  background-size:28px 28px;
+  color:#FFFFFF;
+}
+.bg-white-clean{
+  background-color:#FFFFFF;
+  border-top:var(--border);
+  border-bottom:var(--border);
+}
+
+h1,h2,h3{
+  font-family:var(--font-display);
+  text-wrap:balance;
+  margin:0;
+}
+p{text-wrap:pretty}
+a{
+  color:var(--ink);
+  transition-property:color,transform,box-shadow,background-color,border-color;
+  transition-duration:150ms;
+  transition-timing-function:ease-out;
+}
+a:hover{color:var(--blue)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{
+  outline:3px solid var(--yellow);
+  outline-offset:2px;
+}
+
+.mono{
+  font-family:var(--font-mono);
+  font-variant-numeric:tabular-nums;
+}
+.preco{
+  text-transform:none;
+  font-family:var(--font-mono);
+  font-variant-numeric:tabular-nums;
+}
+.no-lower{text-transform:none}
+
+.container{
+  max-width:1240px;
+  margin:0 auto;
+  padding-left:24px;
+  padding-right:24px;
+}
+
+/* Tactile buttons */
+.btn{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  font-family:var(--font-display);
+  font-weight:800;
+  text-decoration:none;
+  border:var(--border);
+  border-radius:999px;
+  box-shadow:var(--shadow-sm);
+  cursor:pointer;
+  overflow:hidden;
+  min-height:44px;
+  transition-property:transform,box-shadow,background-color,color;
+  transition-duration:150ms;
+  transition-timing-function:ease-out;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--ink)}
+.btn:active{transform:translateY(2px) scale(.98);box-shadow:0 1px 0 var(--ink)}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{color:#fff}
+.btn-yellow{background:var(--yellow);color:var(--ink)}
+.btn-yellow:hover{color:var(--ink)}
+.btn-white{background:#fff;color:var(--ink);font-weight:700}
+.btn-white:hover{color:var(--ink);background:#FEFDF9}
+.btn-sheen::after{
+  content:'';
+  position:absolute;
+  top:-40%;
+  left:-70%;
+  width:42%;
+  height:180%;
+  background:linear-gradient(110deg,transparent 0%,rgba(255,255,255,.4) 50%,transparent 100%);
+  transform:skewX(-18deg);
+  pointer-events:none;
+}
+.btn-sheen:hover::after{animation:sheen 650ms ease-out forwards}
+
+.hl-yellow{
+  background:var(--yellow);
+  color:var(--ink);
+  border-radius:10px;
+  padding:0 12px 3px;
+  display:inline-block;
+  transform:rotate(-1.1deg);
+  box-shadow:inset 0 -3px 0 rgba(15,23,42,.12);
+}
+
+/* Sticky floating header */
+.site-header{
+  position:sticky;
+  top:14px;
+  z-index:45;
+  max-width:1240px;
+  margin:0 auto;
+  padding:14px 24px 0;
+}
+.header-bar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  align-items:center;
+  justify-content:space-between;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(12px);
+  border:var(--border);
+  border-radius:18px;
+  box-shadow:var(--shadow-sm);
+  padding:10px 12px 10px 18px;
+  transition-property:box-shadow;
+  transition-duration:200ms;
+}
+.site-header.scrolled .header-bar{
+  box-shadow:0 6px 0 var(--ink),0 14px 30px rgba(15,23,42,.16);
+}
+.brand-link{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  text-decoration:none;
+}
+.brand-link img{
+  width:36px;
+  height:34px;
+  object-fit:contain;
+  transition:transform 260ms var(--ease-spring);
+}
+.brand-link:hover img{transform:rotate(-10deg) scale(1.08)}
+.brand-name{
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:26px;
+  letter-spacing:-.04em;
+  color:var(--ink);
+}
+.brand-handle{
+  font-size:12.5px;
+  color:var(--muted);
+  background:#F1F5F9;
+  border:1.5px solid #CBD5E1;
+  border-radius:999px;
+  padding:3px 9px;
+}
+.site-nav{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:2px;
+}
+.nav-link{
+  padding:9px 13px;
+  font-weight:600;
+  font-size:15px;
+  text-decoration:none;
+  border-radius:10px;
+}
+.nav-link:hover{background:#F1F5F9;color:var(--blue)}
+.nav-cta{margin-left:8px;padding:10px 18px;font-size:15px}
+
+/* =========================================================
+   1. HERO WITH LIVE ANIMATED FLOW DIAGRAM
+   ========================================================= */
+.hero-wrap{padding-bottom:76px}
+.hero{
+  padding:46px 24px 0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);
+  gap:44px;
+  align-items:center;
+}
+.hero-copy{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:22px;
+}
+.live-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  background:var(--yellow);
+  border:var(--border);
+  border-radius:999px;
+  padding:6px 14px;
+  font-size:12.5px;
+  font-weight:700;
+  letter-spacing:.03em;
+  box-shadow:3px 3px 0 var(--ink);
+  margin:0;
+}
+.live-dot{
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:var(--green);
+  border:1.5px solid var(--ink);
+  animation:pulse-dot 2s infinite;
+  flex-shrink:0;
+}
+.hero h1{
+  font-weight:800;
+  font-size:clamp(46px,5.2vw,76px);
+  line-height:.96;
+  letter-spacing:-.04em;
+}
+.hero-sub{
+  margin:0;
+  max-width:520px;
+  font-size:19px;
+  line-height:1.55;
+  color:var(--muted);
+}
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.hero-actions .btn{font-size:17px;padding:15px 26px}
+.hero-note{margin:0;font-size:13px;color:var(--subtle)}
+
+/* Official Store Logos */
+.lojas{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:9px;
+}
+.loja-chip{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  height:36px;
+  padding:0 13px;
+  background:#fff;
+  border:1.5px solid var(--ink);
+  border-radius:11px;
+  box-shadow:2px 2px 0 rgba(15,23,42,.15);
+}
+.loja-chip img{display:block;width:auto;object-fit:contain}
+.loja-chip img.logo-amz{height:17px;transform:translateY(2px)}
+.loja-chip img.logo-ml{height:21px}
+.loja-chip img.logo-shp{height:19px;transform:translateY(-1px)}
+.loja-chip img.logo-acer{height:15px}
+.loja-chip img.logo-kabum{height:18px}
+
+/* Hero Live Flow Diagram */
+.flow-board{
+  position:relative;
+  min-width:0;
+  background:#FFFFFF;
+  border:var(--border);
+  border-radius:28px;
+  box-shadow:var(--shadow-lg);
+  padding:22px 20px 20px;
+  display:flex;
+  flex-direction:column;
+  gap:0;
+}
+.flow-board-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:14px;
+  padding-right:108px;
+}
+.flow-kicker{
+  font-size:11.5px;
+  font-weight:800;
+  letter-spacing:.06em;
+  color:var(--blue);
+  background:var(--blue-soft);
+  border:1.5px solid var(--blue);
+  border-radius:999px;
+  padding:4px 10px;
+}
+.flow-incoming{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+  position:relative;
+  z-index:2;
+}
+.flow-offer-btn{
+  text-align:left;
+  background:#F8FAFC;
+  border:2px solid #CBD5E1;
+  border-radius:14px;
+  padding:10px 11px;
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  transition-property:transform,border-color,background-color,box-shadow;
+  transition-duration:200ms;
+}
+.flow-offer-btn:hover{border-color:var(--ink);transform:translateY(-2px)}
+.flow-offer-btn.active{
+  background:#FFFDF0;
+  border-color:var(--ink);
+  box-shadow:3px 3px 0 var(--ink);
+  transform:translateY(-2px);
+}
+.fo-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:4px;
+  font-size:10.5px;
+  font-weight:700;
+  color:var(--subtle);
+}
+.fo-pct{
+  background:var(--orange);
+  color:#fff;
+  padding:1px 6px;
+  border-radius:5px;
+  font-size:10.5px;
+  font-weight:800;
+}
+.fo-prod{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.fo-prod img{
+  width:38px;
+  height:38px;
+  border-radius:8px;
+  background:#fff;
+  padding:3px;
+  object-fit:contain;
+  border:1px solid #E2E8F0;
+  flex-shrink:0;
+}
+.fo-name{
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:12.5px;
+  line-height:1.15;
+  color:var(--ink);
+}
+.fo-price{
+  font-size:13px;
+  font-weight:800;
+  color:var(--blue);
+  margin-top:2px;
+}
+
+/* SVG Animated Pipes */
+.flow-pipes{
+  width:100%;
+  height:42px;
+  display:block;
+}
+.pipe-base{
+  fill:none;
+  stroke:#CBD5E1;
+  stroke-width:2.5;
+  stroke-dasharray:6 5;
+}
+.pipe-active{
+  fill:none;
+  stroke:var(--blue);
+  stroke-width:3;
+  stroke-dasharray:7 6;
+  animation:dash-flow 1.1s linear infinite;
+}
+.pipe-out-active{
+  fill:none;
+  stroke:var(--orange);
+  stroke-width:3;
+  stroke-dasharray:7 6;
+  animation:dash-flow 1.1s linear infinite;
+}
+
+/* Center Hub: Pilinha Conferindo */
+.flow-hub{
+  position:relative;
+  background:var(--blue);
+  color:#fff;
+  border:var(--border);
+  border-radius:20px;
+  box-shadow:5px 5px 0 var(--ink);
+  padding:14px 16px;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  z-index:2;
+}
+.hub-mascot{
+  width:74px;
+  height:74px;
+  border-radius:16px;
+  background:#fff;
+  border:var(--border);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+  overflow:hidden;
+}
+.hub-mascot img{
+  width:64px;
+  height:64px;
+  object-fit:contain;
+  animation:peek 3s ease-in-out infinite;
+}
+.hub-info{
+  min-width:0;
+  flex:1;
+}
+.hub-badge-row{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-bottom:5px;
+}
+.hub-pill{
+  font-size:10.5px;
+  font-weight:800;
+  background:var(--yellow);
+  color:var(--ink);
+  border:1.5px solid var(--ink);
+  border-radius:999px;
+  padding:2px 9px;
+}
+.hub-status{
+  font-size:11px;
+  color:#DBEAFE;
+  font-weight:700;
+}
+.hub-title{
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:15.5px;
+  line-height:1.2;
+  margin:0 0 4px;
+}
+.hub-detail{
+  font-size:12px;
+  color:#E2E8F0;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+}
+.hub-verdict{
+  color:#6EE7B7;
+  font-weight:700;
+}
+
+/* Destination Channels Row */
+.flow-dests{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;
+  position:relative;
+  z-index:2;
+}
+.dest-card{
+  background:#F8FAFC;
+  border:2px solid #CBD5E1;
+  border-radius:14px;
+  padding:11px 12px;
+  text-decoration:none;
+  color:var(--ink);
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  transition-property:transform,border-color,background-color,box-shadow;
+  transition-duration:220ms;
+}
+.dest-card:hover{
+  border-color:var(--ink);
+  transform:translateY(-2px);
+  color:var(--ink);
+}
+.dest-card.ping{
+  background:#ECFDF5;
+  border-color:var(--ink);
+  box-shadow:3px 3px 0 var(--ink);
+}
+.dest-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:6px;
+}
+.dest-name{
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:13.5px;
+}
+.dest-tick{
+  font-size:10.5px;
+  font-weight:800;
+  color:#047857;
+  opacity:.35;
+  transition:opacity 200ms;
+}
+.dest-card.ping .dest-tick{opacity:1}
+.dest-sub{
+  font-size:11px;
+  color:var(--muted);
+}
+
+.flow-sticker{
+  position:absolute;
+  top:-38px;
+  right:-14px;
+  width:118px;
+  height:auto;
+  transform:rotate(6deg);
+  filter:drop-shadow(0 6px 10px rgba(15,23,42,.2));
+  pointer-events:none;
+  z-index:5;
+}
+
+/* =========================================================
+   2. DARK SHOWCASE: 3 REAL DEALS
+   ========================================================= */
+.ofertas-sec{
+  padding:88px 24px 96px;
+  border-top:var(--border);
+  border-bottom:var(--border);
+}
+.ofertas-inner{
+  display:flex;
+  flex-direction:column;
+  gap:44px;
+}
+.ofertas-head-row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:24px;
+}
+.ofertas-head{max-width:680px}
+.section-eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.06em;
+  padding:5px 12px;
+  border-radius:999px;
+  margin:0 0 14px;
+}
+.eyebrow-dark{
+  background:rgba(250,202,21,.14);
+  color:var(--yellow);
+  border:1.5px solid rgba(250,202,21,.4);
+}
+.eyebrow-light{
+  background:var(--blue-soft);
+  color:var(--blue);
+  border:1.5px solid var(--blue);
+}
+.eyebrow-blue{
+  background:rgba(255,255,255,.15);
+  color:var(--yellow);
+  border:1.5px solid rgba(255,255,255,.35);
+}
+.ofertas-head h2{
+  font-weight:800;
+  font-size:clamp(34px,4.4vw,54px);
+  line-height:1.02;
+  letter-spacing:-.04em;
+  color:#FFFFFF;
+}
+.ofertas-head p{
+  margin:14px 0 0;
+  font-size:17.5px;
+  line-height:1.55;
+  color:#CBD5E1;
+}
+.ofertas-sticker{
+  width:104px;
+  height:auto;
+  animation:wob 3.2s ease-in-out infinite;
+  filter:drop-shadow(0 8px 14px rgba(0,0,0,.35));
+}
+
+.ofertas-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:28px;
+}
+.deal-card{
+  position:relative;
+  background:#FFFFFF;
+  color:var(--ink);
+  border:var(--border);
+  border-radius:22px;
+  box-shadow:6px 6px 0 var(--blue);
+  padding:18px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  transition-property:transform,box-shadow;
+  transition-duration:220ms;
+  transition-timing-function:var(--ease-spring);
+}
+.deal-card.featured{
+  box-shadow:6px 6px 0 var(--yellow);
+}
+.deal-card:hover{
+  transform:translate(-3px,-6px) rotate(-.6deg);
+  box-shadow:10px 11px 0 var(--yellow);
+}
+.deal-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+}
+.deal-niche{
+  margin:0;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.06em;
+  border:1.5px solid var(--ink);
+  border-radius:999px;
+  padding:4px 10px;
+}
+.deal-store{
+  font-size:11px;
+  font-weight:700;
+  color:var(--blue);
+  background:var(--blue-soft);
+  border-radius:999px;
+  padding:4px 10px;
+}
+.deal-img-box{
+  height:186px;
+  border-radius:14px;
+  background:#fff;
+  border:1.5px solid #E2E8F0;
+  padding:14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+.deal-img-box img{
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  transition:transform 280ms var(--ease-spring);
+}
+.deal-card:hover .deal-img-box img{transform:scale(1.06)}
+.deal-title{
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:20px;
+  line-height:1.2;
+  flex-grow:1;
+}
+.deal-proof{
+  font-size:12px;
+  font-weight:700;
+  color:#047857;
+}
+.deal-price-row{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:10px;
+}
+.deal-old{
+  margin:0;
+  font-size:14px;
+  color:var(--subtle);
+  text-decoration:line-through;
+}
+.deal-now{
+  margin:2px 0 0;
+  font-weight:800;
+  font-size:32px;
+  letter-spacing:-.03em;
+  line-height:1;
+}
+.deal-badge{
+  font-weight:800;
+  font-size:18px;
+  color:#fff;
+  background:var(--orange);
+  border:3px solid #fff;
+  box-shadow:0 3px 8px rgba(15,23,42,.25);
+  border-radius:10px;
+  padding:5px 10px;
+  transform:rotate(-5deg);
+}
+.deal-cta{border-radius:12px;padding:12px 16px;font-size:15px;width:100%}
+.ofertas-foot{
+  margin:0;
+  font-size:13px;
+  color:#94A3B8;
+  text-align:center;
+}
+
+/* Marquee */
+.marquee-wrap{
+  background:var(--yellow);
+  color:var(--ink);
+  border-bottom:var(--border);
+  padding:14px 0;
+  overflow:hidden;
+}
+.marquee-track{
+  display:flex;
+  gap:34px;
+  width:max-content;
+  animation:run 26s linear infinite;
+  font-family:var(--font-stamp);
+  font-stretch:70%;
+  font-style:italic;
+  font-weight:900;
+  font-size:28px;
+  white-space:nowrap;
+}
+.marquee-wrap:hover .marquee-track{animation-play-state:paused}
+
+/* =========================================================
+   3. TRUE SCROLL-STORYTELLING: COMO FUNCIONA
+   ========================================================= */
+.sec{padding:96px 0}
+.como-grid{
+  display:grid;
+  grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
+  gap:48px;
+  align-items:start;
+  margin-top:48px;
+}
+.como-rail-wrap{
+  position:relative;
+  padding-left:34px;
+}
+.como-rail-bg{
+  position:absolute;
+  left:10px;
+  top:20px;
+  bottom:20px;
+  width:4px;
+  background:#CBD5E1;
+  border-radius:999px;
+}
+.como-rail-fill{
+  position:absolute;
+  left:10px;
+  top:20px;
+  width:4px;
+  height:33%;
+  background:var(--blue);
+  border-radius:999px;
+  transition:height 360ms cubic-bezier(.22,1,.36,1);
+}
+.como-steps{
+  display:flex;
+  flex-direction:column;
+  gap:36px;
+}
+.como-step{
+  position:relative;
+  text-align:left;
+  width:100%;
+  background:#fff;
+  border:var(--border);
+  border-radius:20px;
+  box-shadow:4px 4px 0 rgba(15,23,42,.15);
+  padding:24px;
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  transition-property:transform,box-shadow,background-color;
+  transition-duration:220ms;
+}
+.como-step::before{
+  content:'';
+  position:absolute;
+  left:-32px;
+  top:26px;
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  background:#fff;
+  border:3px solid var(--ink);
+  transition:background-color 220ms,transform 220ms;
+}
+.como-step.active{
+  background:#FFFDF4;
+  box-shadow:var(--shadow-md);
+  transform:translate(-2px,-2px);
+}
+.como-step.active::before{
+  background:var(--yellow);
+  transform:scale(1.22);
+}
+.step-kicker{
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.05em;
+  color:var(--blue);
+  margin:0;
+}
+.como-step h3{
+  font-size:24px;
+  font-weight:800;
+  letter-spacing:-.025em;
+}
+.como-step p{
+  margin:0;
+  font-size:15.5px;
+  line-height:1.55;
+  color:var(--muted);
+}
+
+.stage-sticky{
+  position:sticky;
+  top:102px;
+}
+.stage-card{
+  background:#fff;
+  border:var(--border);
+  border-radius:24px;
+  box-shadow:var(--shadow-lg);
+  overflow:hidden;
+}
+.stage-bar{
+  background:var(--dark);
+  color:#fff;
+  padding:14px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.stage-dots{display:flex;align-items:center;gap:8px}
+.stage-dot{
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:#334155;
+  transition:background-color 200ms,transform 200ms;
+}
+.stage-dot.active{background:var(--yellow);transform:scale(1.25)}
+.stage-next{
+  border:1.5px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);
+  color:#fff;
+  border-radius:999px;
+  padding:5px 12px;
+  font-family:var(--font-mono);
+  font-size:11.5px;
+  font-weight:700;
+  cursor:pointer;
+}
+.stage-next:hover{background:rgba(255,255,255,.2)}
+.stage-body{
+  padding:26px;
+  min-height:372px;
+  background:#FAF8F2;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.stage-panel{display:none}
+.stage-panel.active{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  animation:stage-in 280ms ease-out;
+}
+.raw-box{
+  background:#fff;
+  border:2px dashed #94A3B8;
+  border-radius:14px;
+  padding:16px;
+  font-size:13.5px;
+  line-height:1.55;
+  color:var(--muted);
+}
+.parsed-chips{display:flex;flex-wrap:wrap;gap:8px}
+.parsed-chip{
+  background:#fff;
+  border:1.5px solid var(--ink);
+  border-radius:999px;
+  padding:5px 11px;
+  font-size:12px;
+  font-weight:700;
+}
+.parsed-chip.hl{background:var(--yellow)}
+.parsed-chip.bad{background:#FEE2E2;color:#991B1B;border-color:#991B1B}
+
+.chart-box{
+  position:relative;
+  background:#fff;
+  border:var(--border);
+  border-radius:16px;
+  padding:16px;
+}
+.chart-head{
+  margin-bottom:10px;
+  padding-right:118px;
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:16.5px;
+}
+.chart-svg{width:100%;height:146px;display:block}
+.chart-line{stroke-dasharray:460;stroke-dashoffset:460}
+.stage-panel.active .chart-line{animation:draw-line 900ms ease-out forwards}
+.stage-sticker-stamp{
+  position:absolute;
+  right:10px;
+  top:-20px;
+  width:108px;
+  height:auto;
+  filter:drop-shadow(0 4px 8px rgba(15,23,42,.2));
+  transform:rotate(6deg);
+  pointer-events:none;
+}
+.stage-panel.active .stage-sticker-stamp{animation:stamp-in 420ms var(--ease-spring) 220ms both}
+
+.chat-bubble{
+  background:#fff;
+  border:var(--border);
+  border-radius:18px 18px 18px 6px;
+  padding:16px;
+  box-shadow:5px 5px 0 var(--ink);
+}
+.bubble-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.bubble-tag{
+  font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;
+  background:var(--blue-soft);color:var(--blue);border:1.5px solid var(--blue);
+}
+.bubble-hook{margin:0 0 10px;font-size:14px;color:var(--muted);font-weight:600}
+.bubble-prod{
+  display:flex;gap:12px;align-items:center;background:#F8FAFC;
+  border:1.5px solid #E2E8F0;border-radius:12px;padding:10px;margin-bottom:10px;
+}
+.bubble-prod img{
+  width:68px;height:68px;border-radius:8px;background:#fff;object-fit:contain;padding:4px;
+  outline:1px solid rgba(0,0,0,.08);outline-offset:-1px;flex-shrink:0;
+}
+.bubble-title{margin:0 0 4px;font-family:var(--font-display);font-weight:800;font-size:15.5px;line-height:1.2}
+.bubble-prices{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px}
+.bubble-old{font-size:12.5px;color:var(--subtle);text-decoration:line-through}
+.bubble-now{font-size:21px;font-weight:800}
+.bubble-pct{font-size:11.5px;font-weight:800;background:var(--orange);color:#fff;padding:2px 7px;border-radius:6px}
+.bubble-foot{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted)}
+
+/* =========================================================
+   4. INTERACTIVE SAVINGS SIMULATOR ("NA PONTA DO LÁPIS")
+   ========================================================= */
+.sim-sec{
+  padding:96px 24px;
+  border-top:var(--border);
+  border-bottom:var(--border);
+}
+.sim-head{
+  max-width:740px;
+  margin-bottom:36px;
+}
+.sim-head h2{
+  font-weight:800;
+  font-size:clamp(34px,4.4vw,54px);
+  line-height:1.02;
+  letter-spacing:-.04em;
+  color:#fff;
+}
+.sim-head p{
+  margin:14px 0 0;
+  font-size:18px;
+  line-height:1.55;
+  color:#DBEAFE;
+}
+.sim-card{
+  background:#fff;
+  color:var(--ink);
+  border:var(--border);
+  border-radius:26px;
+  box-shadow:10px 10px 0 var(--ink);
+  padding:32px;
+  display:flex;
+  flex-direction:column;
+  gap:28px;
+}
+.sim-top-bar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.sim-label{
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:20px;
+  margin:0;
+}
+.sim-quick-actions{
+  display:flex;
+  gap:8px;
+}
+.sim-mini-btn{
+  font-family:var(--font-mono);
+  font-size:12px;
+  font-weight:700;
+  background:#F1F5F9;
+  color:var(--ink);
+  border:1.5px solid var(--ink);
+  border-radius:999px;
+  padding:6px 12px;
+  cursor:pointer;
+}
+.sim-mini-btn:hover{background:var(--yellow)}
+
+.sim-chips{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+}
+.sim-chip{
+  text-align:left;
+  background:#F8FAFC;
+  color:var(--ink);
+  border:2px solid #CBD5E1;
+  border-radius:16px;
+  padding:14px 15px;
+  cursor:pointer;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  min-height:78px;
+  transition-property:transform,background-color,border-color,box-shadow;
+  transition-duration:160ms;
+}
+.sim-chip:hover{
+  border-color:var(--ink);
+  transform:translateY(-2px);
+}
+.sim-chip[aria-pressed="true"]{
+  background:#FFFBEB;
+  border-color:var(--ink);
+  box-shadow:4px 4px 0 var(--ink);
+  transform:translate(-1px,-2px);
+}
+.sim-chip-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+}
+.sim-chip-name{
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:16px;
+}
+.sim-check{
+  width:22px;
+  height:22px;
+  border-radius:999px;
+  border:1.5px solid #94A3B8;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:12px;
+  font-weight:800;
+  background:#fff;
+  color:transparent;
+  flex-shrink:0;
+  transition:background-color 150ms,color 150ms,border-color 150ms;
+}
+.sim-chip[aria-pressed="true"] .sim-check{
+  background:var(--yellow);
+  border-color:var(--ink);
+  color:var(--ink);
+}
+.sim-chip-sub{
+  font-size:12px;
+  color:var(--muted);
+}
+.sim-chip[aria-pressed="true"] .sim-chip-sub{
+  color:#047857;
+  font-weight:700;
+}
+
+/* Comparison bars */
+.sim-bars{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:20px;
+  background:#FAF8F2;
+  border:1.5px solid #E2E8F0;
+  border-radius:18px;
+}
+.sim-bar-row{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.sim-bar-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:12px;
+  font-size:14px;
+  font-weight:700;
+}
+.sim-track{
+  width:100%;
+  height:20px;
+  background:#E2E8F0;
+  border:1.5px solid var(--ink);
+  border-radius:999px;
+  overflow:hidden;
+}
+.sim-fill{
+  height:100%;
+  border-radius:999px;
+  transition:width 380ms cubic-bezier(.22,1,.36,1);
+}
+.sim-fill-full{background:#94A3B8;width:100%}
+.sim-fill-deal{background:var(--blue);width:52%}
+
+/* Dark result banner */
+.sim-result{
+  background:var(--dark);
+  color:#fff;
+  border:var(--border);
+  border-radius:20px;
+  padding:24px 26px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.sim-result-eyebrow{
+  font-size:12px;
+  color:#93C5FD;
+  margin:0 0 4px;
+}
+.sim-result-num{
+  text-transform:none;
+  font-family:var(--font-mono);
+  font-variant-numeric:tabular-nums;
+  font-weight:800;
+  font-size:clamp(30px,4vw,46px);
+  color:var(--yellow);
+  line-height:1.05;
+  margin:0;
+}
+.sim-result-sub{
+  margin:6px 0 0;
+  font-size:14.5px;
+  color:#CBD5E1;
+}
+.sim-result .btn{
+  padding:15px 24px;
+  font-size:16.5px;
+}
+
+/* =========================================================
+   5. CANAIS + REDES
+   ========================================================= */
+.canais-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:28px;
+  margin-top:36px;
+}
+.canal-card{
+  background:#fff;
+  border:var(--border);
+  border-radius:22px;
+  box-shadow:var(--shadow-md);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  transition-property:transform,box-shadow;
+  transition-duration:180ms;
+}
+.canal-card:hover{transform:translate(-3px,-4px);box-shadow:9px 9px 0 var(--ink)}
+.canal-head{
+  border-bottom:var(--border);
+  padding:20px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.canal-head-title{
+  margin:0;
+  font-family:var(--font-stamp);
+  font-stretch:70%;
+  font-style:italic;
+  font-weight:900;
+  font-size:40px;
+  line-height:1;
+}
+.canal-cadence{
+  font-size:12px;
+  font-weight:700;
+  background:rgba(255,255,255,.94);
+  color:var(--ink);
+  border:1.5px solid var(--ink);
+  border-radius:999px;
+  padding:4px 11px;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+.canal-body{
+  padding:22px 24px 24px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  flex-grow:1;
+}
+.canal-body p{margin:0;font-size:16px;line-height:1.55;color:var(--muted);flex-grow:1}
+.canal-btns{display:flex;flex-wrap:wrap;gap:10px}
+.canal-btns .btn{padding:11px 20px;font-size:15.5px}
+
+.social-strip{
+  margin-top:24px;
+  background:#fff;
+  border:var(--border);
+  border-radius:18px;
+  box-shadow:4px 4px 0 var(--ink);
+  padding:16px 22px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+}
+.social-strip-links{display:flex;flex-wrap:wrap;gap:10px}
+.social-mini{
+  display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;
+  text-decoration:none;background:var(--bg);border:1.5px solid var(--ink);
+  border-radius:999px;padding:7px 14px;min-height:40px;
+}
+.social-mini:hover{background:var(--yellow);color:var(--ink);transform:translateY(-2px)}
+
+/* =========================================================
+   6. EDITORIAL 2-COLUMN FAQ (STICKY LEFT SIDEBAR)
+   ========================================================= */
+.faq-sec{padding:96px 0}
+.faq-grid{
+  display:grid;
+  grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);
+  gap:48px;
+  align-items:start;
+}
+.faq-side{
+  position:sticky;
+  top:102px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.faq-side h2{
+  font-weight:800;
+  font-size:clamp(34px,4vw,48px);
+  line-height:1.02;
+  letter-spacing:-.04em;
+}
+.faq-search{
+  width:100%;
+  min-height:44px;
+  padding:9px 14px;
+  font-family:var(--font-body);
+  font-size:15px;
+  color:var(--ink);
+  background:var(--bg);
+  border:var(--border);
+  border-radius:12px;
+  box-shadow:3px 3px 0 rgba(15,23,42,.12);
+}
+.faq-pills{display:flex;flex-wrap:wrap;gap:8px}
+.faq-pill{
+  font-family:var(--font-mono);
+  font-size:12px;
+  font-weight:700;
+  background:#fff;
+  color:var(--ink);
+  border:1.5px solid var(--ink);
+  border-radius:999px;
+  padding:7px 13px;
+  min-height:38px;
+  cursor:pointer;
+}
+.faq-pill[aria-pressed="true"]{
+  background:var(--yellow);
+  box-shadow:2px 2px 0 var(--ink);
+}
+.faq-pilinha-card{
+  background:var(--dark);
+  color:#fff;
+  border:var(--border);
+  border-radius:20px;
+  box-shadow:var(--shadow-sm);
+  padding:18px;
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-top:6px;
+}
+.faq-pilinha-card img{
+  width:68px;
+  height:68px;
+  object-fit:contain;
+  flex-shrink:0;
+}
+.faq-pilinha-card p{
+  margin:0 0 8px;
+  font-size:13.5px;
+  line-height:1.45;
+  color:#CBD5E1;
+}
+.faq-pilinha-card a{
+  color:var(--yellow);
+  font-size:13px;
+  font-weight:700;
+  text-decoration:none;
+}
+.faq-pilinha-card a:hover{text-decoration:underline;color:#fff}
+
+.faq-list{display:flex;flex-direction:column;gap:14px}
+.faq-item{
+  background:var(--bg);
+  border:var(--border);
+  border-radius:16px;
+  box-shadow:4px 4px 0 var(--ink);
+  padding:18px 22px;
+  transition-property:transform,background-color;
+  transition-duration:150ms;
+}
+.faq-item[open]{background:#fff}
+.faq-item.faq-hidden{display:none}
+.faq-item summary{
+  list-style:none;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  font-family:var(--font-display);
+  font-weight:700;
+  font-size:18.5px;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-plus{
+  width:32px;
+  height:32px;
+  border-radius:999px;
+  border:1.5px solid var(--ink);
+  background:#fff;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-family:var(--font-mono);
+  font-size:20px;
+  line-height:1;
+  flex-shrink:0;
+  transition:transform 200ms var(--ease-spring),background-color 200ms;
+}
+.faq-item[open] .faq-plus{transform:rotate(45deg);background:var(--yellow)}
+.faq-answer{
+  margin:14px 0 0;
+  padding-top:12px;
+  border-top:1.5px dashed #CBD5E1;
+  font-size:15.5px;
+  line-height:1.6;
+  color:var(--muted);
+  animation:stage-in 200ms ease-out;
+}
+.faq-empty{
+  display:none;
+  text-align:center;
+  padding:24px;
+  background:var(--bg);
+  border:2px dashed #94A3B8;
+  border-radius:16px;
+  font-size:14px;
+  color:var(--muted);
+}
+
+/* =========================================================
+   7. FINAL SELF-REFERENTIAL DEAL CTA
+   ========================================================= */
+.final-cta-wrap{padding:88px 24px 104px}
+.final-cta{
+  position:relative;
+  background:var(--blue);
+  color:#fff;
+  border:var(--border);
+  border-radius:28px;
+  box-shadow:var(--shadow-lg);
+  padding:52px 48px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:32px;
+  align-items:center;
+  justify-content:space-between;
+}
+.final-cta-copy{
+  flex:1 1 440px;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.final-cta h2{
+  font-weight:800;
+  font-size:clamp(34px,4.5vw,58px);
+  line-height:.98;
+  letter-spacing:-.04em;
+}
+.final-deal-strip{
+  display:inline-flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px;
+  background:rgba(11,19,36,.32);
+  border:1.5px solid rgba(255,255,255,.28);
+  border-radius:16px;
+  padding:12px 16px;
+  align-self:flex-start;
+}
+.final-cta-btns{display:flex;flex-wrap:wrap;gap:14px}
+.final-cta-btns .btn{font-size:17px;padding:15px 26px}
+.final-pilinha{
+  width:268px;
+  height:256px;
+  object-fit:contain;
+  animation:peek 2.9s ease-in-out infinite;
+}
+.final-sticker{
+  position:absolute;
+  top:-30px;
+  right:52px;
+  width:158px;
+  height:auto;
+  transform:rotate(5deg);
+  filter:drop-shadow(0 6px 12px rgba(15,23,42,.28));
+  pointer-events:none;
+}
+
+/* =========================================================
+   8. ORIGINAL DOIS PILA FOOTER: CUPOM FISCAL / NOTINHA
+   ========================================================= */
+.site-footer{
+  border-top:var(--border);
+  padding:68px 24px 52px;
+}
+.footer-grid{
+  max-width:1240px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
+  gap:48px;
+  align-items:center;
+}
+.footer-left{display:flex;flex-direction:column;gap:22px}
+.footer-brand{display:flex;align-items:center;gap:14px}
+.footer-brand img{width:44px;height:41px;object-fit:contain}
+.footer-brand-name{
+  font-family:var(--font-display);
+  font-weight:800;
+  font-size:34px;
+  letter-spacing:-.04em;
+  line-height:1;
+}
+.footer-pitch{margin:0;font-size:17px;line-height:1.6;color:#CBD5E1;max-width:440px}
+.stamp-action-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.stamp-btn{padding:12px 20px;font-size:15px}
+.stamp-counter{font-size:12.5px;color:#93C5FD}
+.trust-row{
+  display:flex;flex-wrap:wrap;gap:9px;padding-top:18px;border-top:1px solid #1E293B;
+}
+.trust-pill{
+  display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;
+  border:1.5px solid #334155;border-radius:999px;padding:6px 13px;color:#F8FAFC;
+  background:rgba(255,255,255,.04);
+}
+.footer-legal{margin:0;font-size:12.5px;line-height:1.6;color:#94A3B8}
+
+.receipt-wrap{display:flex;justify-content:center}
+.receipt-card{
+  position:relative;
+  width:100%;
+  max-width:520px;
+  background:var(--receipt);
+  color:var(--ink);
+  padding:28px 26px 26px;
+  box-shadow:0 20px 44px rgba(0,0,0,.45);
+  border-left:2px solid var(--ink);
+  border-right:2px solid var(--ink);
+}
+.receipt-edge{
+  position:absolute;left:-2px;right:-2px;height:14px;
+  background-repeat:repeat-x;background-size:20px 14px;pointer-events:none;
+}
+.receipt-edge-top{
+  top:-13px;
+  background-image:linear-gradient(135deg,transparent 50%,var(--receipt) 50%),linear-gradient(225deg,transparent 50%,var(--receipt) 50%);
+  background-position:0 0,10px 0;
+}
+.receipt-edge-bot{
+  bottom:-13px;
+  background-image:linear-gradient(315deg,transparent 50%,var(--receipt) 50%),linear-gradient(45deg,transparent 50%,var(--receipt) 50%);
+  background-position:0 0,10px 0;
+}
+.receipt-head{text-align:center;padding-bottom:14px;border-bottom:2px dashed #CBD5E1}
+.receipt-title{font-weight:800;font-size:15px;letter-spacing:.04em;margin:0}
+.receipt-meta{font-size:11.5px;color:#64748B;margin:5px 0 0}
+.receipt-list{display:flex;flex-direction:column;gap:4px;padding:14px 0;border-bottom:2px dashed #CBD5E1}
+.receipt-row{
+  display:flex;align-items:baseline;gap:8px;padding:9px 10px;border-radius:10px;
+  text-decoration:none;color:var(--ink);min-height:42px;
+  transition-property:background-color,transform;transition-duration:140ms;
+}
+.receipt-row:hover{background:var(--yellow);color:var(--ink);transform:translateX(4px)}
+.r-idx{font-size:11.5px;color:#64748B;font-weight:700;flex-shrink:0}
+.receipt-row:hover .r-idx{color:var(--ink)}
+.r-name{font-family:var(--font-display);font-weight:800;font-size:16px;flex-shrink:0}
+.r-handle{font-size:11.5px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.r-dots{flex:1 1 18px;min-width:12px;border-bottom:2px dotted #CBD5E1;transform:translateY(-3px)}
+.receipt-row:hover .r-dots{border-color:rgba(15,23,42,.35)}
+.r-val{font-size:13px;font-weight:800;color:var(--blue);white-space:nowrap;flex-shrink:0}
+.receipt-row:hover .r-val{color:var(--ink)}
+.receipt-total{padding:14px 10px 10px;display:flex;flex-direction:column;gap:6px}
+.r-tot-line{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.receipt-stamp-zone{display:flex;justify-content:center;padding:4px 0 16px}
+.receipt-stamp{
+  display:inline-block;
+  border:3px solid var(--blue);
+  border-radius:12px;
+  padding:7px 16px;
+  color:var(--blue);
+  background:rgba(26,86,219,.06);
+  font-family:var(--font-stamp);
+  font-style:italic;
+  font-weight:900;
+  font-size:15px;
+  line-height:1.08;
+  letter-spacing:.03em;
+  transform:rotate(-4deg);
+  box-shadow:inset 0 0 0 2px rgba(26,86,219,.2);
+  pointer-events:none;
+}
+.receipt-stamp.thump{animation:stamp-thump 360ms var(--ease-spring)}
+.receipt-barcode-wrap{
+  padding-top:12px;border-top:2px dashed #CBD5E1;
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+}
+.receipt-barcode{
+  width:100%;height:34px;
+  background:repeating-linear-gradient(90deg,#0F172A 0 2px,transparent 2px 5px,#0F172A 5px 6px,transparent 6px 9px,#0F172A 9px 13px,transparent 13px 15px,#0F172A 15px 16px,transparent 16px 20px);
+}
+
+/* Sticky Mobile Bottom CTA */
+.mobile-sticky-cta{display:none}
+
+/* Scroll reveal */
+.reveal{
+  opacity:0;
+  transform:translateY(18px);
+  transition-property:opacity,transform;
+  transition-duration:520ms;
+  transition-timing-function:cubic-bezier(.22,1,.36,1);
+}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* Keyframes */
 @keyframes run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@keyframes peek{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-12px) rotate(3deg)}}
-@keyframes wob{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(-4deg) scale(1.05)}}
-details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}
-details[open] .mais{transform:rotate(45deg)}
+@keyframes peek{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(2.5deg)}}
+@keyframes wob{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(-3deg) scale(1.04)}}
+@keyframes sheen{0%{left:-70%}100%{left:145%}}
+@keyframes dash-flow{from{stroke-dashoffset:26}to{stroke-dashoffset:0}}
+@keyframes pulse-dot{
+  0%{box-shadow:0 0 0 0 rgba(16,185,129,.7)}
+  70%{box-shadow:0 0 0 8px rgba(16,185,129,0)}
+  100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}
+}
+@keyframes stage-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw-line{to{stroke-dashoffset:0}}
+@keyframes stamp-in{
+  0%{opacity:0;transform:scale(1.35) rotate(14deg)}
+  100%{opacity:1;transform:scale(1) rotate(6deg)}
+}
+@keyframes stamp-thump{
+  0%{transform:scale(1.42) rotate(-12deg);opacity:.4}
+  55%{transform:scale(.92) rotate(-2deg);opacity:1}
+  100%{transform:scale(1) rotate(-4deg);opacity:1}
+}
+
+/* Responsive */
+@media (max-width:1060px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:34px;padding-top:32px}
+  .hero-copy{align-items:center;text-align:center}
+  .hero-actions,.lojas{justify-content:center}
+  .ofertas-grid{grid-template-columns:minmax(0,1fr)}
+  .como-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .stage-sticky{position:static}
+  .sim-chips{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .canais-grid{grid-template-columns:minmax(0,1fr)}
+  .faq-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .faq-side{position:static}
+  .footer-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+}
+
 @media (max-width:760px){
-header{padding:14px 14px 0!important}
-header>div{flex-wrap:nowrap!important;padding:10px 10px 10px 14px!important;border-radius:16px!important}
-header a[href="#topo"] span:last-child{display:none}
-header a[href="#topo"] span{font-size:23px!important}
-header a[href="#topo"] img{width:30px!important;height:28px!important}
-header nav a:not(.btn){display:none}
-header nav a.btn{margin-left:0!important;padding:9px 16px!important;font-size:14px}
-#topo{padding:40px 20px 24px!important;gap:16px!important}
-#topo>div[aria-hidden]{left:auto!important;right:-34px!important;top:-6px!important;animation:none!important;transform:scale(.45) rotate(12deg)}
-#topo>p[aria-hidden]{display:none}
-#topo h1{font-size:42px!important;max-width:330px}
-#topo h1+p{font-size:17px!important}
-#topo>div:not([aria-hidden]):not(.lojas){flex-direction:column;width:100%;gap:12px!important}
-#topo>div:not([aria-hidden]):not(.lojas) a{justify-content:center;text-align:center;font-size:17px!important;padding:15px!important}
-#ofertas{padding:48px 20px 64px!important;gap:24px!important}
-.tit-ofertas{margin:0!important}
-#ofertas img[src="pilinha.png"]{display:none}
-#ofertas .card>div[aria-hidden]{display:none}
-#como,#canais,#duvidas{padding-top:64px!important}
-section div[style*="padding:56px 48px"]{padding:40px 24px!important}
-section div[style*="padding:56px 48px"] img{width:200px!important;height:auto!important;margin:0 auto}
+  .site-header{top:8px;padding:10px 14px 0}
+  .header-bar{flex-wrap:nowrap;padding:9px 10px 9px 14px;border-radius:16px}
+  .brand-handle,.nav-link{display:none}
+  .brand-name{font-size:22px}
+  .brand-link img{width:30px;height:28px}
+  .nav-cta{margin-left:0;padding:9px 15px;font-size:14px;min-height:40px}
+
+  .hero-wrap{padding-bottom:52px}
+  .hero{padding:26px 18px 0;gap:26px}
+  .hero h1{font-size:40px;max-width:340px}
+  .hero-sub{font-size:16.5px;max-width:100%}
+  .hero-actions{flex-direction:column;width:100%}
+  .hero-actions .btn{width:100%;font-size:16.5px;padding:14px 18px}
+
+  .flow-board{padding:16px 14px;border-radius:22px;box-shadow:5px 5px 0 var(--ink)}
+  .flow-board-head{padding-right:0}
+  .flow-kicker{font-size:10.5px;white-space:nowrap}
+  .flow-sticker{display:none!important}
+  .flow-incoming{grid-template-columns:minmax(0,1fr);gap:8px}
+  .flow-offer-btn{flex-direction:row;align-items:center;justify-content:space-between;padding:9px 10px}
+  .fo-top{flex-direction:column;align-items:flex-end;order:2}
+  .flow-pipes{height:24px}
+  .flow-hub{padding:12px;gap:12px}
+  .hub-mascot{width:58px;height:58px}
+  .hub-mascot img{width:50px;height:50px}
+  .flow-dests{grid-template-columns:minmax(0,1fr);gap:8px}
+  .dest-card{flex-direction:row;align-items:center;justify-content:space-between;padding:10px 12px}
+  .dest-top{gap:10px}
+
+  .ofertas-sec{padding:64px 18px 72px}
+  .ofertas-sticker{display:none}
+
+  .sec{padding:64px 0}
+  .como-rail-wrap{padding-left:0}
+  .como-rail-bg,.como-rail-fill,.como-step::before{display:none}
+  .como-steps{gap:14px}
+  .como-step{padding:16px}
+  .stage-body{padding:16px;min-height:310px}
+  .chart-head{padding-right:86px;font-size:15px}
+  .stage-sticker-stamp{width:86px;top:-14px;right:6px}
+
+  .sim-sec{padding:64px 18px}
+  .sim-card{padding:20px 16px;border-radius:22px;box-shadow:6px 6px 0 var(--ink)}
+  .sim-chips{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .sim-chip{padding:11px 12px;min-height:70px}
+  .sim-chip-name{font-size:14.5px}
+  .sim-result{padding:20px 18px}
+  .sim-result .btn{width:100%;font-size:15px;padding:14px 16px;white-space:nowrap}
+
+  .canal-head{padding:16px 18px}
+  .canal-head-title{font-size:32px}
+  .canal-cadence{font-size:11px;padding:4px 9px}
+
+  .faq-sec{padding:64px 0}
+  .faq-item{padding:16px 18px}
+  .faq-item summary{font-size:17px}
+
+  .final-cta-wrap{padding:52px 18px 72px}
+  .final-cta{padding:36px 22px;border-radius:22px}
+  .final-pilinha{width:196px;height:auto;margin:0 auto}
+  .final-sticker{width:124px;top:-22px;right:16px}
+  .final-cta-btns{width:100%}
+  .final-cta-btns .btn{width:100%}
+
+  .site-footer{padding:52px 18px 96px}
+  .receipt-card{padding:24px 16px 22px}
+  .r-handle{display:none}
+  .receipt-stamp{font-size:13.5px;padding:6px 14px}
+
+  .mobile-sticky-cta{
+    display:flex;
+    gap:10px;
+    position:fixed;
+    left:14px;
+    right:14px;
+    bottom:12px;
+    z-index:45;
+    background:rgba(11,19,36,.95);
+    backdrop-filter:blur(10px);
+    border:2px solid var(--ink);
+    border-radius:18px;
+    padding:9px;
+    box-shadow:0 10px 26px rgba(0,0,0,.35);
+    opacity:0;
+    transform:translateY(110%);
+    pointer-events:none;
+    transition-property:opacity,transform;
+    transition-duration:240ms;
+    transition-timing-function:cubic-bezier(.22,1,.36,1);
+  }
+  .mobile-sticky-cta.show{opacity:1;transform:translateY(0);pointer-events:auto}
+  .mobile-sticky-cta .btn{flex:1;min-height:44px;padding:10px 12px;font-size:14.5px;box-shadow:0 3px 0 var(--ink)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important;
+  }
+  .reveal{opacity:1;transform:none}
 }
 </style>
-
 </head>
 <body>
 
-<div style="text-transform:lowercase;min-height:100vh;font-family:'Inter',system-ui,sans-serif;color:#111827;background-color:#F8F6F0;background-image:linear-gradient(rgba(17,24,39,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(17,24,39,.045) 1px,transparent 1px);background-size:28px 28px;overflow:hidden">
+<div class="page">
 
-<!-- Topo -->
-<header style="max-width:1240px;margin:0 auto;padding:24px 24px 0">
-  <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:#fff;border:2px solid #111827;border-radius:18px;box-shadow:0 4px 0 #111827;padding:12px 14px 12px 20px">
-    <a href="#topo" style="display:flex;align-items:center;gap:10px;text-decoration:none">
-      <img src="logo.png" alt="" style="width:38px;height:35px;object-fit:contain">
-      <span style="font-family:'Inter Tight',sans-serif;font-weight:800;font-size:28px;letter-spacing:-.045em">dois pila</span>
-      <span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#4B5563">@doispila</span>
-    </a>
-    <nav aria-label="Principal" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px">
-      <a href="#ofertas" style="padding:10px 14px;font-weight:500;text-decoration:none">As boas do dia</a>
-      <a href="#como" style="padding:10px 14px;font-weight:500;text-decoration:none">Como funciona</a>
-      <a href="#canais" style="padding:10px 14px;font-weight:500;text-decoration:none">Canais</a>
-      <a href="#duvidas" style="padding:10px 14px;font-weight:500;text-decoration:none">Dúvidas</a>
-      <a class="btn" href="https://t.me/doispila" style="margin-left:6px;font-family:'Inter Tight',sans-serif;font-weight:800;text-decoration:none;color:#fff;background:#FF5A1F;border:2px solid #111827;border-radius:999px;box-shadow:0 4px 0 #111827;padding:11px 20px">Entrar no canal</a>
-    </nav>
-  </div>
-</header>
-
-<!-- Hero -->
-<section id="topo" style="max-width:1240px;margin:0 auto;padding:84px 24px 40px;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:26px">
-  <div aria-hidden="true" style="position:absolute;left:24px;top:70px;filter:drop-shadow(0 4px 6px rgba(17,24,39,.22));animation:wob 2.4s ease-in-out infinite">
-    <div class="star" style="width:150px;height:150px;background:#fff;display:flex;align-items:center;justify-content:center">
-      <div class="star" style="width:136px;height:136px;background:#FACA15;display:flex;align-items:center;justify-content:center;font-family:'Archivo',sans-serif;font-stretch:70%;font-style:italic;font-weight:900;font-size:30px;line-height:.9">SÓ<br>2 PILA!</div>
+<!-- 1. HERO (WARM CREAM GRAPH PAPER) -->
+<div class="bg-cream hero-wrap">
+  <header class="site-header" id="site-header">
+    <div class="header-bar">
+      <a class="brand-link" href="#topo">
+        <img src="logo.png" alt="">
+        <span class="brand-name">dois pila</span>
+        <span class="brand-handle mono">@doispila</span>
+      </a>
+      <nav class="site-nav" aria-label="principal">
+        <a class="nav-link" href="#ofertas">as boas</a>
+        <a class="nav-link" href="#como">como funciona</a>
+        <a class="nav-link" href="#economia">economia</a>
+        <a class="nav-link" href="#canais">canais</a>
+        <a class="nav-link" href="#duvidas">dúvidas</a>
+        <a class="btn btn-orange btn-sheen nav-cta" href="https://t.me/doispila">entrar no canal</a>
+      </nav>
     </div>
+  </header>
+
+  <section id="topo" class="container hero">
+    <div class="hero-copy">
+      <p class="live-pill mono">
+        <span class="live-dot" aria-hidden="true"></span>
+        cada pila conferido · 07h às 00h
+      </p>
+      <h1>as boas do dia, <span class="hl-yellow">sem enrolação.</span></h1>
+      <p class="hero-sub">ofertas relâmpago, cupons e erros de preço de tecnologia, hardware e perfumes, conferidos no histórico de 90 dias antes de chegar no seu celular.</p>
+      <div class="hero-actions">
+        <a class="btn btn-orange btn-sheen" href="https://t.me/doispila">
+          entrar no telegram
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#FACA15" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path></svg>
+        </a>
+        <a class="btn btn-white" href="https://bit.ly/doispila-whats">entrar no whatsapp</a>
+      </div>
+      <p class="hero-note mono">grátis · só oferta, sem conversa · sai quando quiser</p>
+      <div class="lojas" aria-label="lojas monitoradas">
+        <span class="loja-chip" title="Amazon"><img class="logo-amz" src="logo-amazon.svg" alt="Amazon"></span>
+        <span class="loja-chip" title="Mercado Livre"><img class="logo-ml" src="logo-ml.png" alt="Mercado Livre"></span>
+        <span class="loja-chip" title="Shopee"><img class="logo-shp" src="logo-shopee.svg" alt="Shopee"></span>
+        <span class="loja-chip" title="Acer"><img class="logo-acer" src="logo-acer.svg" alt="Acer"></span>
+        <span class="loja-chip" title="KaBuM!"><img class="logo-kabum" src="logo-kabum.svg" alt="KaBuM!"></span>
+      </div>
+    </div>
+
+    <!-- Live Animated Flow Diagram -->
+    <div class="flow-board" id="hero-flow" aria-label="fluxo ao vivo de ofertas do dois pila">
+      <img class="flow-sticker" src="sticker-ta-valendo.png" alt="" aria-hidden="true">
+
+      <div class="flow-board-head">
+        <span class="flow-kicker mono">chegando agora das lojas</span>
+        <span class="mono" style="font-size:11px;color:var(--subtle)">clique numa oferta</span>
+      </div>
+
+      <div class="flow-incoming" role="tablist" aria-label="ofertas entrando no robô">
+        <button class="flow-offer-btn active" type="button" role="tab" aria-selected="true" data-flow="0">
+          <div class="fo-top mono">
+            <span data-fl="loja">shopee</span>
+            <span class="fo-pct" data-fl="desconto">-45%</span>
+          </div>
+          <div class="fo-prod">
+            <img data-fl="imagem" src="oferta-monitor.jpg" alt="Monitor Gamer LG 24 IPS 144Hz">
+            <div>
+              <div class="fo-name" data-fl="aba">monitor lg</div>
+              <div class="fo-price preco" data-fl="preco">R$ 430</div>
+            </div>
+          </div>
+        </button>
+
+        <button class="flow-offer-btn" type="button" role="tab" aria-selected="false" data-flow="1">
+          <div class="fo-top mono">
+            <span data-fl="loja">amazon</span>
+            <span class="fo-pct" data-fl="desconto">-57%</span>
+          </div>
+          <div class="fo-prod">
+            <img data-fl="imagem" src="oferta-fone.jpg" alt="Fone JBL Tune 530BT">
+            <div>
+              <div class="fo-name" data-fl="aba">fone jbl</div>
+              <div class="fo-price preco" data-fl="preco">R$ 169</div>
+            </div>
+          </div>
+        </button>
+
+        <button class="flow-offer-btn" type="button" role="tab" aria-selected="false" data-flow="2">
+          <div class="fo-top mono">
+            <span data-fl="loja">mercado livre</span>
+            <span class="fo-pct" data-fl="desconto">-59%</span>
+          </div>
+          <div class="fo-prod">
+            <img data-fl="imagem" src="oferta-perfume.webp" alt="Natura Essencial Intenso">
+            <div>
+              <div class="fo-name" data-fl="aba">perfume</div>
+              <div class="fo-price preco" data-fl="preco">R$ 114</div>
+            </div>
+          </div>
+        </button>
+      </div>
+
+      <!-- Animated SVG connectors IN -->
+      <svg class="flow-pipes" viewBox="0 0 540 42" preserveAspectRatio="none" aria-hidden="true">
+        <path id="pin-0" class="pipe-active" d="M 90 0 C 90 24, 270 16, 270 42"/>
+        <path id="pin-1" class="pipe-base" d="M 270 0 L 270 42"/>
+        <path id="pin-2" class="pipe-base" d="M 450 0 C 450 24, 270 16, 270 42"/>
+      </svg>
+
+      <!-- Center Hub: Pilinha Conferindo -->
+      <div class="flow-hub" aria-live="polite">
+        <div class="hub-mascot">
+          <img src="pilinha.png" alt="Pilinha conferindo oferta">
+        </div>
+        <div class="hub-info">
+          <div class="hub-badge-row mono">
+            <span class="hub-pill">pilinha conferindo</span>
+            <span class="hub-status" id="hub-status">histórico 90 dias ✓</span>
+          </div>
+          <p class="hub-title" id="hub-title">monitor gamer lg 24" ips 144hz</p>
+          <div class="hub-detail mono">
+            <span>de <span class="preco" id="hub-old" style="text-decoration:line-through;opacity:.75">R$ 783</span> por <strong class="preco" id="hub-now" style="color:var(--yellow)">R$ 430</strong></span>
+            <span class="hub-verdict" id="hub-verdict">✓ menor em 90 dias</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated SVG connectors OUT -->
+      <svg class="flow-pipes" viewBox="0 0 540 42" preserveAspectRatio="none" aria-hidden="true">
+        <path id="pout-0" class="pipe-out-active" d="M 270 0 C 270 24, 90 16, 90 42"/>
+        <path id="pout-1" class="pipe-out-active" d="M 270 0 L 270 42"/>
+        <path id="pout-2" class="pipe-base" d="M 270 0 C 270 24, 450 16, 450 42"/>
+      </svg>
+
+      <!-- Destination Channels -->
+      <div class="flow-dests">
+        <a class="dest-card ping" data-dest="0" href="https://t.me/doispila">
+          <div class="dest-top">
+            <span class="dest-name">telegram</span>
+            <span class="dest-tick mono">✓✓</span>
+          </div>
+          <span class="dest-sub mono">@doispila · tech</span>
+        </a>
+        <a class="dest-card ping" data-dest="1" href="https://bit.ly/doispila-whats">
+          <div class="dest-top">
+            <span class="dest-name">whats tech</span>
+            <span class="dest-tick mono">✓✓</span>
+          </div>
+          <span class="dest-sub mono">ofertas do dia</span>
+        </a>
+        <a class="dest-card" data-dest="2" href="https://bit.ly/doispila-perfumes">
+          <div class="dest-top">
+            <span class="dest-name">whats perfumes</span>
+            <span class="dest-tick mono">✓✓</span>
+          </div>
+          <span class="dest-sub mono">só perfumaria</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- 2. DARK SHOWCASE: 3 REAL DEALS -->
+<section id="ofertas" class="bg-dark-grid ofertas-sec">
+  <div class="container ofertas-inner">
+    <div class="ofertas-head-row reveal">
+      <div class="ofertas-head">
+        <p class="section-eyebrow eyebrow-dark mono">✦ vitrine real dos canais</p>
+        <h2>é assim que a oferta chega no seu celular.</h2>
+        <p>três achados reais que já saíram nos canais, com foto limpa, preço conferido no histórico e link oficial da loja.</p>
+      </div>
+      <img class="ofertas-sticker" src="sticker-so-2-pila.png" alt="" aria-hidden="true">
+    </div>
+
+    <div class="ofertas-grid" id="ofertas-grid">
+      <article class="deal-card reveal" data-deal="0">
+        <div class="deal-top">
+          <p class="deal-niche mono" data-f="nicho">hardware</p>
+          <span class="deal-store mono" data-f="loja">shopee</span>
+        </div>
+        <div class="deal-img-box">
+          <img data-f="imagem" src="oferta-monitor.jpg" alt="Monitor Gamer LG 24 polegadas IPS Full HD 144Hz">
+        </div>
+        <h3 class="deal-title" data-f="titulo">monitor gamer lg 24" ips 144hz</h3>
+        <span class="deal-proof mono" data-f="prova">↓ menor preço em 90 dias</span>
+        <div class="deal-price-row">
+          <div>
+            <p class="deal-old preco" data-f="preco_antigo">R$ 783</p>
+            <p class="deal-now preco" data-f="preco">R$ 430</p>
+          </div>
+          <span class="deal-badge mono" data-f="desconto">-45%</span>
+        </div>
+        <a class="btn btn-white deal-cta" data-f="cta" href="https://t.me/doispila">ver no telegram</a>
+      </article>
+
+      <article class="deal-card featured reveal" data-deal="1" style="transition-delay:70ms">
+        <div class="deal-top">
+          <p class="deal-niche mono" data-f="nicho">tecnologia</p>
+          <span class="deal-store mono" data-f="loja">amazon</span>
+        </div>
+        <div class="deal-img-box">
+          <img data-f="imagem" src="oferta-fone.jpg" alt="Fone de Ouvido JBL On Ear Tune 530BT">
+        </div>
+        <h3 class="deal-title" data-f="titulo">fone jbl tune 530bt bluetooth</h3>
+        <span class="deal-proof mono" data-f="prova">✓ conferido no histórico</span>
+        <div class="deal-price-row">
+          <div>
+            <p class="deal-old preco" data-f="preco_antigo">R$ 395</p>
+            <p class="deal-now preco" data-f="preco">R$ 169</p>
+          </div>
+          <span class="deal-badge mono" data-f="desconto">-57%</span>
+        </div>
+        <a class="btn btn-orange btn-sheen deal-cta" data-f="cta" href="https://t.me/doispila">ver no telegram</a>
+      </article>
+
+      <article class="deal-card reveal" data-deal="2" style="transition-delay:140ms">
+        <div class="deal-top">
+          <p class="deal-niche mono" data-f="nicho">perfumes</p>
+          <span class="deal-store mono" data-f="loja">mercado livre</span>
+        </div>
+        <div class="deal-img-box">
+          <img data-f="imagem" src="oferta-perfume.webp" alt="Perfume Natura Essencial Intenso 100ml">
+        </div>
+        <h3 class="deal-title" data-f="titulo">natura essencial intenso 100ml</h3>
+        <span class="deal-proof mono" data-f="prova">✓ loja oficial verificada</span>
+        <div class="deal-price-row">
+          <div>
+            <p class="deal-old preco" data-f="preco_antigo">R$ 278</p>
+            <p class="deal-now preco" data-f="preco">R$ 114</p>
+          </div>
+          <span class="deal-badge mono" data-f="desconto">-59%</span>
+        </div>
+        <a class="btn btn-white deal-cta" data-f="cta" href="https://bit.ly/doispila-perfumes">ver no whatsapp</a>
+      </article>
+    </div>
+
+    <p class="ofertas-foot mono">ofertas reais já postadas nos canais. preços mudam rápido; novas ofertas saem todo dia, das 7h à meia-noite.</p>
   </div>
-  <p aria-hidden="true" style="position:absolute;right:30px;top:96px;margin:0;font-family:'Archivo',sans-serif;font-stretch:70%;font-style:italic;font-weight:900;font-size:30px;color:#fff;background:#1A56DB;border:4px solid #fff;box-shadow:0 4px 10px rgba(17,24,39,.22);padding:8px 22px;transform:rotate(-7deg);clip-path:polygon(0 0,100% 0,94% 50%,100% 100%,0 100%,6% 50%)">TÁ VALENDO!</p>
-  <p style="margin:0;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.06em;background:#FACA15;border:2px solid #111827;border-radius:999px;padding:7px 16px">ACHADOS &amp; FLASH DEALS</p>
-  <h1 style="margin:0;max-width:900px;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:clamp(46px,6.4vw,84px);line-height:.98;letter-spacing:-.045em">As boas do dia, <span style="background:#FACA15;border-radius:6px;padding:0 12px;display:inline-block;transform:rotate(-1.2deg)">sem enrolação.</span></h1>
-  <p style="margin:0;max-width:600px;font-size:20px;line-height:1.55;color:#374151">As ofertas relâmpago mais quentes da internet, conferidas no histórico de preço e entregues direto no seu celular.</p>
-  <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
-    <a class="btn" href="https://t.me/doispila" style="display:inline-flex;align-items:center;gap:10px;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:18px;text-decoration:none;color:#fff;background:#FF5A1F;border:2px solid #111827;border-radius:999px;box-shadow:0 4px 0 #111827;padding:16px 28px">Entrar no Telegram
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="#FACA15" stroke="#111827" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"></path></svg></a>
-    <a class="btn" href="https://bit.ly/doispila-whats" style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:18px;text-decoration:none;background:#fff;border:2px solid #111827;border-radius:999px;box-shadow:0 4px 0 #111827;padding:16px 26px">Entrar no WhatsApp</a>
-  </div>
-  <p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;color:#4B5563">Grátis · só oferta, sem conversa · sai quando quiser</p>
-  <div class="lojas" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:4px"><span style="font-family:'JetBrains Mono',monospace;font-weight:600;font-size:12px;background:#fff;border:1.5px solid #111827;border-radius:999px;padding:5px 12px">Amazon</span><span style="font-family:'JetBrains Mono',monospace;font-weight:600;font-size:12px;background:#fff;border:1.5px solid #111827;border-radius:999px;padding:5px 12px">Mercado Livre</span><span style="font-family:'JetBrains Mono',monospace;font-weight:600;font-size:12px;background:#fff;border:1.5px solid #111827;border-radius:999px;padding:5px 12px">Shopee</span><span style="font-family:'JetBrains Mono',monospace;font-weight:600;font-size:12px;background:#fff;border:1.5px solid #111827;border-radius:999px;padding:5px 12px">KaBuM</span></div>
 </section>
 
-<!-- Ofertas -->
-<section id="ofertas" style="max-width:1240px;margin:0 auto;padding:150px 24px 96px;display:flex;flex-direction:column;align-items:center;gap:36px">
-  <h2 class="tit-ofertas" style="margin:-90px 0 130px;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-.04em;text-align:center">É assim que a oferta chega no seu celular.</h2>
-  <div style="width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px">
-    <div class="card" style="position:relative;background:#fff;border:2px solid #111827;border-radius:20px;box-shadow:6px 6px 0 #111827;padding:18px;display:flex;flex-direction:column;gap:14px">
-      <p style="margin:0;align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:1.5px solid #111827;border-radius:999px;padding:4px 10px">CASA</p>
-      <div style="height:170px;border-radius:14px;background:#EFEBE1;display:flex;align-items:center;justify-content:center">
-        <svg width="96" height="96" viewBox="0 0 64 64" fill="none" stroke="#111827" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h28l4 10v30a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V20z"></path><path d="M14 22h36"></path><circle cx="32" cy="16" r="2"></circle><rect x="22" y="30" width="20" height="16" rx="3"></rect><path d="M28 38h8"></path></svg>
-      </div>
-      <p style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:20px">Air Fryer 4L</p>
-      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:10px">
-        <div><p class="preco" style="margin:0;font-family:'JetBrains Mono',monospace;font-size:14px;color:#6B7280;text-decoration:line-through">R$ 349</p><p class="preco" style="margin:2px 0 0;font-family:'JetBrains Mono',monospace;font-weight:800;font-size:30px;letter-spacing:-.03em">R$ 199</p></div>
-        <span style="font-family:'JetBrains Mono',monospace;font-weight:800;font-size:18px;color:#fff;background:#FF5A1F;border:3px solid #fff;box-shadow:0 2px 6px rgba(17,24,39,.25);border-radius:10px;padding:5px 10px;transform:rotate(-6deg)">-43%</span>
-      </div>
-      <a class="btn" href="https://t.me/doispila" style="text-align:center;font-family:'Inter Tight',sans-serif;font-weight:800;text-decoration:none;border:2px solid #111827;border-radius:12px;box-shadow:0 4px 0 #111827;padding:12px">IR PARA A OFERTA</a>
-    </div>
-    <div class="card" style="position:relative;background:#fff;border:2px solid #111827;border-radius:20px;box-shadow:6px 6px 0 #111827;padding:18px;display:flex;flex-direction:column;gap:14px">
-      <img src="pilinha.png" alt="Pilinha, o mascote do dois pila: uma etiqueta azul sorridente segurando uma placa de -60%" style="position:absolute;left:50%;top:-158px;margin-left:-74px;width:170px;height:163px;object-fit:contain;animation:peek 2.8s ease-in-out infinite">
-      <p style="margin:0;align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:1.5px solid #111827;border-radius:999px;padding:4px 10px">TECNOLOGIA</p>
-      <div style="height:170px;border-radius:14px;background:#EFEBE1;display:flex;align-items:center;justify-content:center">
-        <svg width="96" height="96" viewBox="0 0 64 64" fill="none" stroke="#111827" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 38v-6a20 20 0 0 1 40 0v6"></path><rect x="8" y="36" width="12" height="18" rx="4"></rect><rect x="44" y="36" width="12" height="18" rx="4"></rect></svg>
-      </div>
-      <p style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:20px">Fone Bluetooth</p>
-      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:10px">
-        <div><p class="preco" style="margin:0;font-family:'JetBrains Mono',monospace;font-size:14px;color:#6B7280;text-decoration:line-through">R$ 129</p><p class="preco" style="margin:2px 0 0;font-family:'JetBrains Mono',monospace;font-weight:800;font-size:30px;letter-spacing:-.03em">R$ 59</p></div>
-        <span style="font-family:'JetBrains Mono',monospace;font-weight:800;font-size:18px;color:#fff;background:#FF5A1F;border:3px solid #fff;box-shadow:0 2px 6px rgba(17,24,39,.25);border-radius:10px;padding:5px 10px;transform:rotate(-6deg)">-54%</span>
-      </div>
-      <a class="btn" href="https://t.me/doispila" style="text-align:center;font-family:'Inter Tight',sans-serif;font-weight:800;text-decoration:none;color:#fff;background:#FF5A1F;border:2px solid #111827;border-radius:12px;box-shadow:0 4px 0 #111827;padding:12px">IR PARA A OFERTA</a>
-    </div>
-    <div class="card" style="position:relative;background:#fff;border:2px solid #111827;border-radius:20px;box-shadow:6px 6px 0 #111827;padding:18px;display:flex;flex-direction:column;gap:14px">
-      <p style="margin:0;align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.06em;border:1.5px solid #111827;border-radius:999px;padding:4px 10px">MODA</p>
-      <div style="height:170px;border-radius:14px;background:#EFEBE1;display:flex;align-items:center;justify-content:center">
-        <svg width="104" height="104" viewBox="0 0 64 64" fill="none" stroke="#111827" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 44V30l10-4 6 6c6 2 14 3 20 4l12 3a4 4 0 0 1 4 4v1H6z"></path><path d="M6 48h52"></path><path d="M24 34l3-3M30 35l3-3M36 36l3-3"></path></svg>
-      </div>
-      <p style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:20px">Tênis Esportivo</p>
-      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:10px">
-        <div><p class="preco" style="margin:0;font-family:'JetBrains Mono',monospace;font-size:14px;color:#6B7280;text-decoration:line-through">R$ 399</p><p class="preco" style="margin:2px 0 0;font-family:'JetBrains Mono',monospace;font-weight:800;font-size:30px;letter-spacing:-.03em">R$ 229</p></div>
-        <span style="font-family:'JetBrains Mono',monospace;font-weight:800;font-size:18px;color:#fff;background:#FF5A1F;border:3px solid #fff;box-shadow:0 2px 6px rgba(17,24,39,.25);border-radius:10px;padding:5px 10px;transform:rotate(-6deg)">-43%</span>
-      </div>
-      <a class="btn" href="https://t.me/doispila" style="text-align:center;font-family:'Inter Tight',sans-serif;font-weight:800;text-decoration:none;border:2px solid #111827;border-radius:12px;box-shadow:0 4px 0 #111827;padding:12px">IR PARA A OFERTA</a>
-      <div aria-hidden="true" style="position:absolute;right:-14px;top:150px;transform:rotate(8deg);background:#F8F6F0;border:3px solid #fff;box-shadow:0 3px 8px rgba(17,24,39,.22);border-radius:6px;padding:8px 10px;display:flex;flex-direction:column;gap:5px;width:116px">
-        <span style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:9px;letter-spacing:.04em">PREÇO DE DESAPEGO</span>
-        <span class="barcode" style="display:block;height:26px"></span>
-      </div>
-    </div>
-  </div>
-  <p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;color:#4B5563">Exemplos ilustrativos. As ofertas reais saem todo dia, das 7h à meia-noite.</p>
-</section>
-
-<!-- Faixa -->
-<div aria-hidden="true" style="background:#111827;transform:rotate(-1.2deg);margin:0 -20px;padding:16px 0;overflow:hidden">
-  <div style="display:flex;gap:36px;width:max-content;animation:run 24s linear infinite;font-family:'Archivo',sans-serif;font-stretch:70%;font-style:italic;font-weight:900;font-size:32px;color:#FACA15;white-space:nowrap">
-    <span>O CORRE DO DIA</span><span style="color:#FF5A1F">✦</span><span>PISCOU, PERDEU!</span><span style="color:#FF5A1F">✦</span><span>TÁ VALENDO!</span><span style="color:#FF5A1F">✦</span><span>SÓ 2 PILA!</span><span style="color:#FF5A1F">✦</span><span>O CORRE DO DIA</span><span style="color:#FF5A1F">✦</span><span>PISCOU, PERDEU!</span><span style="color:#FF5A1F">✦</span><span>TÁ VALENDO!</span><span style="color:#FF5A1F">✦</span><span>SÓ 2 PILA!</span><span style="color:#FF5A1F">✦</span>
+<!-- Kinetic Yellow Marquee -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <span>cada pila conferido</span><span style="color:#FF5A1F">✦</span>
+    <span>piscou, perdeu!</span><span style="color:#1A56DB">✦</span>
+    <span>tá valendo!</span><span style="color:#FF5A1F">✦</span>
+    <span>só 2 pila!</span><span style="color:#1A56DB">✦</span>
+    <span>o corre do dia</span><span style="color:#FF5A1F">✦</span>
+    <span>cada pila conferido</span><span style="color:#1A56DB">✦</span>
+    <span>piscou, perdeu!</span><span style="color:#FF5A1F">✦</span>
+    <span>tá valendo!</span><span style="color:#1A56DB">✦</span>
+    <span>só 2 pila!</span><span style="color:#FF5A1F">✦</span>
+    <span>o corre do dia</span><span style="color:#1A56DB">✦</span>
   </div>
 </div>
 
-<!-- Como funciona -->
-<section id="como" style="max-width:1240px;margin:0 auto;padding:110px 24px 40px;display:flex;flex-direction:column;gap:44px">
-  <div style="display:flex;flex-direction:column;gap:14px;max-width:760px">
-    <h2 style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.04em">A oferta entra bagunçada. Sai <span style="background:#FACA15;border-radius:5px;padding:0 8px">conferida</span>.</h2>
-    <p style="margin:0;font-size:18px;line-height:1.55;color:#374151">Nada de "promoção" que subiu o preço na véspera. Cada post passa por três etapas antes de chegar em você.</p>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:28px">
-    <div class="card" style="background:#fff;border:2px solid #111827;border-radius:18px;box-shadow:6px 6px 0 #111827;overflow:hidden">
-      <p style="margin:0;font-family:'JetBrains Mono',monospace;font-weight:600;font-size:14px;letter-spacing:.04em;border-bottom:2px solid #111827;padding:16px 22px">01 / O ROBÔ GARIMPA</p>
-      <div style="padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em">Lojas varridas o dia todo</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#374151">Mercado Livre, Amazon, Shopee e KaBuM, atrás de preço que caiu de verdade.</p></div>
+<!-- 3. SCROLL-STORYTELLING: COMO FUNCIONA (WARM CREAM) -->
+<section id="como" class="bg-cream sec">
+  <div class="container">
+    <div style="max-width:760px" class="reveal">
+      <p class="section-eyebrow eyebrow-light mono">01 a 03 · nos bastidores</p>
+      <h2 style="font-weight:800;font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.04em">a oferta entra bagunçada. sai <span class="hl-yellow">conferida.</span></h2>
+      <p style="margin:14px 0 0;font-size:18px;line-height:1.55;color:var(--muted)">nada de "promoção" que subiu o preço na véspera. role ou clique nas etapas para acompanhar o filtro em tempo real.</p>
     </div>
-    <div class="card" style="background:#fff;border:2px solid #111827;border-radius:18px;box-shadow:6px 6px 0 #111827;overflow:hidden">
-      <p style="margin:0;font-family:'JetBrains Mono',monospace;font-weight:600;font-size:14px;letter-spacing:.04em;border-bottom:2px solid #111827;padding:16px 22px">02 / CONFERE O HISTÓRICO</p>
-      <div style="padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em">Preço maquiado fica de fora</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#374151">Compara com o preço dos últimos meses. Se não for desconto real, nem chega no canal.</p></div>
-    </div>
-    <div class="card" style="background:#fff;border:2px solid #111827;border-radius:18px;box-shadow:6px 6px 0 #111827;overflow:hidden">
-      <p style="margin:0;font-family:'JetBrains Mono',monospace;font-weight:600;font-size:14px;letter-spacing:.04em;border-bottom:2px solid #111827;padding:16px 22px">03 / CARIMBA E POSTA</p>
-      <div style="padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em">Chega pronto no celular</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#374151">Foto, preço e link no canal certo. É abrir, conferir e garantir antes de acabar.</p></div>
-    </div>
-  </div>
-</section>
 
-<!-- Canais -->
-<section id="canais" style="max-width:1240px;margin:0 auto;padding:90px 24px 40px;display:flex;flex-direction:column;gap:44px">
-  <h2 style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.04em;max-width:760px">Escolhe o seu canal. Ou entra nos dois.</h2>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px">
-    <div class="card" style="background:#fff;border:2px solid #111827;border-radius:20px;box-shadow:6px 6px 0 #111827;overflow:hidden;display:flex;flex-direction:column">
-      <div style="background:#1A56DB;border-bottom:2px solid #111827;padding:20px 24px"><p style="margin:0;font-family:'Archivo',sans-serif;font-stretch:70%;font-style:italic;font-weight:900;font-size:40px;color:#fff">TECH</p></div>
-      <div style="padding:22px 24px;display:flex;flex-direction:column;gap:18px;flex-grow:1">
-        <p style="margin:0;font-size:16px;line-height:1.55;flex-grow:1;color:#374151">Placa de vídeo, SSD, monitor, periférico gamer, celular e acessórios.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:10px">
-          <a class="btn" href="https://t.me/doispila" style="font-family:'Inter Tight',sans-serif;font-weight:800;text-decoration:none;color:#fff;background:#FF5A1F;border:2px solid #111827;border-radius:999px;box-shadow:0 4px 0 #111827;padding:12px 20px">Telegram</a>
-          <a class="btn" href="https://bit.ly/doispila-whats" style="font-family:'Inter Tight',sans-serif;font-weight:700;text-decoration:none;background:#fff;border:2px solid #111827;border-radius:999px;box-shadow:0 4px 0 #111827;padding:12px 20px">WhatsApp</a>
+    <div class="como-grid">
+      <div class="como-rail-wrap">
+        <div class="como-rail-bg" aria-hidden="true"></div>
+        <div class="como-rail-fill" id="como-rail-fill" aria-hidden="true"></div>
+
+        <div class="como-steps" role="tablist" aria-label="etapas do robô">
+          <button class="como-step active" type="button" role="tab" aria-selected="true" data-step="0">
+            <p class="step-kicker mono">01 / o robô garimpa</p>
+            <h3>lojas varridas o dia todo</h3>
+            <p>monitora amazon, mercado livre, shopee, acer e kabum o dia inteiro atrás de queda real, cupom e erro de preço (bug).</p>
+          </button>
+
+          <button class="como-step" type="button" role="tab" aria-selected="false" data-step="1">
+            <p class="step-kicker mono">02 / confere o histórico</p>
+            <h3>preço maquiado fica de fora</h3>
+            <p>cruza o valor com os últimos 90 dias. se a loja inflou ontem para fingir desconto hoje, o robô barra antes de ir para a fila.</p>
+          </button>
+
+          <button class="como-step" type="button" role="tab" aria-selected="false" data-step="2">
+            <p class="step-kicker mono">03 / carimba e posta</p>
+            <h3>chega pronto no celular</h3>
+            <p>foto limpa, preço real, cupom fácil de copiar e link oficial direto no canal certo. é abrir, conferir e garantir antes de acabar.</p>
+          </button>
+        </div>
+      </div>
+
+      <div class="stage-sticky">
+        <div class="stage-card" aria-live="polite">
+          <div class="stage-bar">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div class="stage-dots" aria-hidden="true">
+                <span class="stage-dot active" data-sdot="0"></span>
+                <span class="stage-dot" data-sdot="1"></span>
+                <span class="stage-dot" data-sdot="2"></span>
+              </div>
+              <span class="mono" id="stage-label" style="font-size:12px;color:#E2E8F0">etapa 01 de 03 · garimpo</span>
+            </div>
+            <button class="stage-next" id="stage-next-btn" type="button">próxima etapa →</button>
+          </div>
+
+          <div class="stage-body">
+            <div class="stage-panel active" data-panel="0">
+              <span class="mono" style="font-size:12px;font-weight:700;color:var(--subtle)">entrada bruta capturada na loja:</span>
+              <div class="raw-box mono">
+                <span class="no-lower">🔥 MONITOR GAMER LG 24U411B-B 24" IPS FHD 144HZ 1MS HDR10 FREESYNC - DE R$ 783,42 POR R$ 430,00 NO PIX OU CUPOM...</span>
+              </div>
+              <div class="parsed-chips mono">
+                <span class="parsed-chip">loja: shopee</span>
+                <span class="parsed-chip">nicho: hardware</span>
+                <span class="parsed-chip hl">preço lido: <span class="preco">R$ 430</span></span>
+                <span class="parsed-chip">estoque: ativo</span>
+              </div>
+              <p style="margin:0;font-size:14.5px;color:var(--muted)">o robô limpa o texto gritando, separa o modelo exato e puxa o link oficial antes da conferência de histórico.</p>
+            </div>
+
+            <div class="stage-panel" data-panel="1">
+              <div class="chart-box">
+                <img class="stage-sticker-stamp" src="sticker-menor-preco.png" alt="selo menor preço">
+                <div class="chart-head">histórico de 90 dias · monitor lg 24"</div>
+                <svg class="chart-svg" viewBox="0 0 420 140" role="img" aria-label="gráfico mostrando queda real de R$ 749 para R$ 430">
+                  <line x1="16" y1="36" x2="404" y2="36" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 5"/>
+                  <text x="20" y="28" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="11" style="text-transform:none">média 90 dias: R$ 749</text>
+                  <path class="chart-line" d="M 18 42 L 88 38 L 154 44 L 224 34 L 292 40 L 342 46 L 392 108" fill="none" stroke="#1A56DB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="392" cy="108" r="7" fill="#FF5A1F" stroke="#0F172A" stroke-width="2.5"/>
+                  <rect x="276" y="94" width="102" height="28" rx="8" fill="#FACA15" stroke="#0F172A" stroke-width="2"/>
+                  <text x="327" y="112" text-anchor="middle" fill="#0F172A" font-family="JetBrains Mono, monospace" font-weight="800" font-size="12" style="text-transform:none">hoje: R$ 430</text>
+                </svg>
+              </div>
+              <div class="parsed-chips mono">
+                <span class="parsed-chip hl">✓ -45% real aprovado</span>
+                <span class="parsed-chip bad">✗ preço maquiado: barrado</span>
+              </div>
+            </div>
+
+            <div class="stage-panel" data-panel="2">
+              <div class="chat-bubble">
+                <div class="bubble-head">
+                  <span class="bubble-tag mono">dois pila · enviado agora</span>
+                  <span class="mono" style="font-size:11px;color:#047857;font-weight:700">✓✓ publicado</span>
+                </div>
+                <p class="bubble-hook">pra aposentar o monitor de 60hz de vez</p>
+                <div class="bubble-prod">
+                  <img src="oferta-monitor.jpg" alt="Monitor Gamer LG 24 IPS 144Hz">
+                  <div>
+                    <p class="bubble-title">monitor gamer lg 24" ips fhd 144hz 1ms</p>
+                    <div class="bubble-prices">
+                      <span class="bubble-old preco">R$ 783</span>
+                      <span class="bubble-now preco">R$ 430</span>
+                      <span class="bubble-pct mono">-45%</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="bubble-foot mono">
+                  <span>👉 subir os hertz: link oficial</span>
+                  <span style="color:#047857;font-weight:700">cada pila conferido</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-    <div class="card" style="background:#fff;border:2px solid #111827;border-radius:20px;box-shadow:6px 6px 0 #111827;overflow:hidden;display:flex;flex-direction:column">
-      <div style="background:#FF5A1F;border-bottom:2px solid #111827;padding:20px 24px"><p style="margin:0;font-family:'Archivo',sans-serif;font-stretch:70%;font-style:italic;font-weight:900;font-size:40px;color:#111827">PERFUMES</p></div>
-      <div style="padding:22px 24px;display:flex;flex-direction:column;gap:18px;flex-grow:1">
-        <p style="margin:0;font-size:16px;line-height:1.55;flex-grow:1;color:#374151">Importados, nacionais e kits presenteáveis com preço de outlet.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:10px">
-          <a class="btn" href="https://bit.ly/doispila-perfumes" style="font-family:'Inter Tight',sans-serif;font-weight:700;text-decoration:none;background:#fff;border:2px solid #111827;border-radius:999px;box-shadow:0 4px 0 #111827;padding:12px 20px">WhatsApp</a>
+  </div>
+</section>
+
+<!-- 4. INTERACTIVE SAVINGS SIMULATOR (PILINHA BLUE SECTION) -->
+<section id="economia" class="bg-blue-grid sim-sec">
+  <div class="container">
+    <div class="sim-head reveal">
+      <p class="section-eyebrow eyebrow-blue mono">✦ na ponta do lápis</p>
+      <h2>quanto você deixa na mesa comprando na hora errada?</h2>
+      <p>marca o que você pretende comprar nos próximos 12 meses. a conta usa a diferença real entre o preço cheio das lojas e os alertas conferidos do dois pila.</p>
+    </div>
+
+    <div class="sim-card reveal">
+      <div class="sim-top-bar">
+        <p class="sim-label">o que está na sua lista este ano?</p>
+        <div class="sim-quick-actions">
+          <button class="sim-mini-btn" id="sim-all" type="button">marcar tudo</button>
+          <button class="sim-mini-btn" id="sim-reset" type="button">padrão (3)</button>
+        </div>
+      </div>
+
+      <div class="sim-chips" id="sim-chips" role="group" aria-label="escolher produtos para simular economia">
+        <button class="sim-chip" type="button" aria-pressed="true" data-full="783" data-deal="430">
+          <span class="sim-chip-top"><span class="sim-chip-name">monitor gamer</span><span class="sim-check" aria-hidden="true">✓</span></span>
+          <span class="sim-chip-sub mono">economiza ~<span class="preco">R$ 353</span></span>
+        </button>
+        <button class="sim-chip" type="button" aria-pressed="true" data-full="395" data-deal="169">
+          <span class="sim-chip-top"><span class="sim-chip-name">fone bluetooth</span><span class="sim-check" aria-hidden="true">✓</span></span>
+          <span class="sim-chip-sub mono">economiza ~<span class="preco">R$ 226</span></span>
+        </button>
+        <button class="sim-chip" type="button" aria-pressed="true" data-full="278" data-deal="114">
+          <span class="sim-chip-top"><span class="sim-chip-name">perfume 100ml</span><span class="sim-check" aria-hidden="true">✓</span></span>
+          <span class="sim-chip-sub mono">economiza ~<span class="preco">R$ 164</span></span>
+        </button>
+        <button class="sim-chip" type="button" aria-pressed="false" data-full="2499" data-deal="1799">
+          <span class="sim-chip-top"><span class="sim-chip-name">placa de vídeo</span><span class="sim-check" aria-hidden="true">✓</span></span>
+          <span class="sim-chip-sub mono">economiza ~<span class="preco">R$ 700</span></span>
+        </button>
+        <button class="sim-chip" type="button" aria-pressed="false" data-full="2399" data-deal="1394">
+          <span class="sim-chip-top"><span class="sim-chip-name">celular 5g</span><span class="sim-check" aria-hidden="true">✓</span></span>
+          <span class="sim-chip-sub mono">economiza ~<span class="preco">R$ 1.005</span></span>
+        </button>
+        <button class="sim-chip" type="button" aria-pressed="false" data-full="3199" data-deal="1999">
+          <span class="sim-chip-top"><span class="sim-chip-name">notebook</span><span class="sim-check" aria-hidden="true">✓</span></span>
+          <span class="sim-chip-sub mono">economiza ~<span class="preco">R$ 1.200</span></span>
+        </button>
+        <button class="sim-chip" type="button" aria-pressed="false" data-full="480" data-deal="289">
+          <span class="sim-chip-top"><span class="sim-chip-name">ssd nvme 1tb</span><span class="sim-check" aria-hidden="true">✓</span></span>
+          <span class="sim-chip-sub mono">economiza ~<span class="preco">R$ 191</span></span>
+        </button>
+        <button class="sim-chip" type="button" aria-pressed="false" data-full="449" data-deal="299">
+          <span class="sim-chip-top"><span class="sim-chip-name">controle / games</span><span class="sim-check" aria-hidden="true">✓</span></span>
+          <span class="sim-chip-sub mono">economiza ~<span class="preco">R$ 150</span></span>
+        </button>
+      </div>
+
+      <div class="sim-bars">
+        <div class="sim-bar-row">
+          <div class="sim-bar-head">
+            <span>comprando no preço normal da loja</span>
+            <span class="preco" id="sim-full-txt">R$ 1.456</span>
+          </div>
+          <div class="sim-track"><div class="sim-fill sim-fill-full" id="sim-full-bar"></div></div>
+        </div>
+        <div class="sim-bar-row">
+          <div class="sim-bar-head">
+            <span style="color:var(--blue)">esperando o alerta conferido do dois pila</span>
+            <span class="preco" id="sim-deal-txt" style="color:var(--blue)">R$ 713</span>
+          </div>
+          <div class="sim-track"><div class="sim-fill sim-fill-deal" id="sim-deal-bar"></div></div>
+        </div>
+      </div>
+
+      <div class="sim-result" aria-live="polite">
+        <div>
+          <p class="sim-result-eyebrow mono" id="sim-items-count">com 3 itens selecionados</p>
+          <p class="sim-result-num" id="sim-save-txt">R$ 743 no seu bolso</p>
+          <p class="sim-result-sub" id="sim-save-sub">51% a menos pagando pelos mesmos produtos, sem pagar nada pelo canal.</p>
+        </div>
+        <a class="btn btn-orange btn-sheen" href="https://t.me/doispila">receber alertas de graça →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CANAIS (WARM CREAM) -->
+<section id="canais" class="bg-cream sec">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-eyebrow eyebrow-light mono">canais oficiais</p>
+      <h2 style="font-weight:800;font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.04em;max-width:760px">escolhe o seu canal. ou entra nos dois.</h2>
+    </div>
+
+    <div class="canais-grid">
+      <div class="canal-card reveal">
+        <div class="canal-head" style="background:#1A56DB">
+          <p class="canal-head-title" style="color:#fff">tech</p>
+          <span class="canal-cadence mono">ofertas + bugs na hora</span>
+        </div>
+        <div class="canal-body">
+          <p>placa de vídeo, ssd, monitor, notebook, periférico gamer, celular e acessórios das grandes lojas, com cupom e erro de preço no minuto em que aparece.</p>
+          <div class="canal-btns">
+            <a class="btn btn-orange btn-sheen" href="https://t.me/doispila">entrar no telegram</a>
+            <a class="btn btn-white" href="https://bit.ly/doispila-whats">entrar no whatsapp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="canal-card reveal" style="transition-delay:80ms">
+        <div class="canal-head" style="background:#FF5A1F">
+          <p class="canal-head-title" style="color:#0F172A">perfumes</p>
+          <span class="canal-cadence mono">a cada 30 min</span>
+        </div>
+        <div class="canal-body">
+          <p>importados, nacionais, árabes e kits presenteáveis com preço de outlet, priorizando lojas oficiais e quedas reais conferidas no histórico.</p>
+          <div class="canal-btns">
+            <a class="btn btn-white" href="https://bit.ly/doispila-perfumes">entrar no whatsapp</a>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- Dúvidas -->
-<section id="duvidas" style="max-width:860px;margin:0 auto;padding:100px 24px 40px;display:flex;flex-direction:column;gap:32px">
-  <h2 style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:clamp(34px,4.4vw,54px);line-height:1.02;letter-spacing:-.04em;text-align:center">Tem dúvida? A gente responde.</h2>
-  <div style="display:flex;flex-direction:column;gap:16px">
-    <details style="background:#fff;border:2px solid #111827;border-radius:16px;box-shadow:4px 4px 0 #111827;padding:20px 24px"><summary style="display:flex;justify-content:space-between;gap:16px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:19px">Precisa pagar alguma coisa?<span class="mais" style="font-family:'JetBrains Mono',monospace;font-size:24px;line-height:1;transition:transform .2s">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#374151">Não. Entrar no canal é grátis e você sai quando quiser.</p></details>
-    <details style="background:#fff;border:2px solid #111827;border-radius:16px;box-shadow:4px 4px 0 #111827;padding:20px 24px"><summary style="display:flex;justify-content:space-between;gap:16px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:19px">Como o dois pila ganha dinheiro?<span class="mais" style="font-family:'JetBrains Mono',monospace;font-size:24px;line-height:1;transition:transform .2s">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#374151">Os links são de afiliado. Quando você compra por eles, a loja paga uma comissão para a gente, e o preço para você é o mesmo.</p></details>
-    <details style="background:#fff;border:2px solid #111827;border-radius:16px;box-shadow:4px 4px 0 #111827;padding:20px 24px"><summary style="display:flex;justify-content:space-between;gap:16px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:19px">Como sei que a oferta é de verdade?<span class="mais" style="font-family:'JetBrains Mono',monospace;font-size:24px;line-height:1;transition:transform .2s">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#374151">Antes de postar, o robô compara com o histórico de preço do produto. Preço maquiado fica de fora.</p></details>
-    <details style="background:#fff;border:2px solid #111827;border-radius:16px;box-shadow:4px 4px 0 #111827;padding:20px 24px"><summary style="display:flex;justify-content:space-between;gap:16px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:19px">Por que "dois pila"?<span class="mais" style="font-family:'JetBrains Mono',monospace;font-size:24px;line-height:1;transition:transform .2s">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#374151">"Pila" é dinheiro em gauchês. "Custou dois pila" quer dizer que saiu baratinho, e é isso que a gente procura.</p></details>
-    <details style="background:#fff;border:2px solid #111827;border-radius:16px;box-shadow:4px 4px 0 #111827;padding:20px 24px"><summary style="display:flex;justify-content:space-between;gap:16px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:19px">Qual é um bom grupo de ofertas de tecnologia no WhatsApp?<span class="mais" style="font-family:'JetBrains Mono',monospace;font-size:24px;line-height:1;transition:transform .2s">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#374151">O dois pila é um grupo de ofertas de tecnologia no WhatsApp e no Telegram. Todo dia ele posta promoções de monitores, placas de vídeo, notebooks, celulares, periféricos e acessórios do Mercado Livre, da Amazon, da KaBuM e de outras lojas, além de cupons e erros de preço.</p></details>
-    <details style="background:#fff;border:2px solid #111827;border-radius:16px;box-shadow:4px 4px 0 #111827;padding:20px 24px"><summary style="display:flex;justify-content:space-between;gap:16px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:19px">Existe grupo de ofertas de perfumes no WhatsApp?<span class="mais" style="font-family:'JetBrains Mono',monospace;font-size:24px;line-height:1;transition:transform .2s">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#374151">Sim. O dois pila perfumes é um grupo só de ofertas de perfumes importados, nacionais e árabes, com cupons e quedas de preço da Amazon, do Mercado Livre e de lojas de perfumaria.</p></details>
-    <details style="background:#fff;border:2px solid #111827;border-radius:16px;box-shadow:4px 4px 0 #111827;padding:20px 24px"><summary style="display:flex;justify-content:space-between;gap:16px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:19px">Quantas ofertas saem por dia?<span class="mais" style="font-family:'JetBrains Mono',monospace;font-size:24px;line-height:1;transition:transform .2s">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#374151">As ofertas saem ao longo do dia, das 7h à meia-noite. Erros de preço e cupons relâmpago são postados na hora em que aparecem.</p></details>
-    <details style="background:#fff;border:2px solid #111827;border-radius:16px;box-shadow:4px 4px 0 #111827;padding:20px 24px"><summary style="display:flex;justify-content:space-between;gap:16px;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:19px">O grupo tem conversa ou é só oferta?<span class="mais" style="font-family:'JetBrains Mono',monospace;font-size:24px;line-height:1;transition:transform .2s">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.6;color:#374151">É só oferta. Apenas os administradores postam, sem conversa paralela e sem divulgação de outros grupos.</p></details>
-  </div>
-</section>
-
-<!-- Chamada final -->
-<section style="max-width:1240px;margin:0 auto;padding:100px 24px 110px">
-  <div style="position:relative;background:#1A56DB;color:#fff;border:2px solid #111827;border-radius:28px;box-shadow:8px 8px 0 #111827;padding:56px 48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
-    <div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:20px">
-      <h2 style="margin:0;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:clamp(36px,4.8vw,60px);line-height:1;letter-spacing:-.045em">A melhor oferta daqui sai de graça.</h2>
-      <p style="margin:0;font-size:18px;line-height:1.5;max-width:480px;color:#E5ECFB">Entra no canal, liga as notificações e deixa o Pilinha avisar quando o preço despencar.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:14px">
-        <a class="btn" href="https://t.me/doispila" style="font-family:'Inter Tight',sans-serif;font-weight:800;font-size:18px;text-decoration:none;color:#111827;background:#FACA15;border:2px solid #111827;border-radius:999px;box-shadow:0 4px 0 #111827;padding:16px 28px">Entrar no Telegram</a>
-        <a class="btn" href="https://bit.ly/doispila-whats" style="font-family:'Inter Tight',sans-serif;font-weight:700;font-size:18px;text-decoration:none;color:#111827;background:#fff;border:2px solid #111827;border-radius:999px;box-shadow:0 4px 0 #111827;padding:16px 26px">Entrar no WhatsApp</a>
+    <div class="social-strip reveal">
+      <div style="display:flex;align-items:center;gap:12px">
+        <img src="sticker-cupom.png" alt="" aria-hidden="true" style="width:52px;height:auto">
+        <div>
+          <p style="margin:0;font-family:var(--font-display);font-weight:800;font-size:17px">também saem destaques nas redes</p>
+          <p style="margin:2px 0 0;font-size:13.5px;color:var(--muted)">as melhores do dia em formato rápido no instagram, threads e x.</p>
+        </div>
+      </div>
+      <div class="social-strip-links mono">
+        <a class="social-mini" href="https://www.instagram.com/doispilaofertas/">instagram @doispilaofertas</a>
+        <a class="social-mini" href="https://www.threads.com/@doispilaofertas">threads @doispilaofertas</a>
+        <a class="social-mini" href="https://x.com/doispilaofertas">x @doispilaofertas</a>
       </div>
     </div>
-    <img src="pilinha.png" alt="" style="width:290px;height:278px;object-fit:contain;animation:peek 2.8s ease-in-out infinite">
-    <p aria-hidden="true" style="position:absolute;top:-24px;right:70px;margin:0;font-family:'Archivo',sans-serif;font-stretch:70%;font-style:italic;font-weight:900;font-size:26px;color:#fff;background:#FF5A1F;border:4px solid #fff;box-shadow:0 4px 10px rgba(17,24,39,.25);border-radius:10px;padding:6px 18px;transform:rotate(5deg)">PISCOU, PERDEU!</p>
   </div>
 </section>
 
-<!-- Rodapé -->
-<footer style="background:#111827;color:#F8F6F0">
-  <div style="max-width:1240px;margin:0 auto;padding:44px 24px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
-    <div style="display:flex;align-items:center;gap:10px">
-      <img src="logo.png" alt="" style="width:40px;height:37px;object-fit:contain">
-      <span style="font-family:'Inter Tight',sans-serif;font-weight:800;font-size:30px;letter-spacing:-.045em">dois pila</span>
+<!-- 6. EDITORIAL 2-COLUMN FAQ (CLEAN WHITE) -->
+<section id="duvidas" class="bg-white-clean faq-sec">
+  <div class="container faq-grid">
+    <div class="faq-side reveal">
+      <p class="section-eyebrow eyebrow-light mono" style="align-self:flex-start;margin:0">tira-dúvidas</p>
+      <h2>tem dúvida? a gente responde.</h2>
+      <input class="faq-search" id="faq-search" type="search" placeholder="buscar: grátis, perfume, spam..." aria-label="buscar nas dúvidas">
+      <div class="faq-pills" role="group" aria-label="filtrar dúvidas por assunto">
+        <button class="faq-pill" type="button" aria-pressed="true" data-cat="todas">todas (8)</button>
+        <button class="faq-pill" type="button" aria-pressed="false" data-cat="canais">canais (4)</button>
+        <button class="faq-pill" type="button" aria-pressed="false" data-cat="precos">preços (2)</button>
+        <button class="faq-pill" type="button" aria-pressed="false" data-cat="sobre">sobre (2)</button>
+      </div>
+
+      <div class="faq-pilinha-card">
+        <img src="pilinha.png" alt="">
+        <div>
+          <p>sem compromisso: entra, acompanha 24h de ofertas e sai com um clique se não curtir.</p>
+          <a class="mono" href="https://t.me/doispila">testar no telegram →</a>
+        </div>
+      </div>
     </div>
-    <div style="display:flex;flex-wrap:wrap;gap:20px;font-family:'JetBrains Mono',monospace;font-size:14px">
-      <a href="https://t.me/doispila" style="color:#F8F6F0">Telegram</a>
-      <a href="https://bit.ly/doispila-whats" style="color:#F8F6F0">WhatsApp</a>
-      <a href="https://x.com/doispilaofertas" style="color:#F8F6F0">X</a>
+
+    <div>
+      <div class="faq-list" id="faq-list">
+        <details class="faq-item" data-cat="precos" open>
+          <summary>precisa pagar alguma coisa?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-answer">não. entrar no canal é grátis e você sai quando quiser.</p>
+        </details>
+        <details class="faq-item" data-cat="sobre">
+          <summary>como o dois pila ganha dinheiro?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-answer">os links são de afiliado. quando você compra por eles, a loja paga uma comissão para a gente, e o preço para você é o mesmo.</p>
+        </details>
+        <details class="faq-item" data-cat="precos">
+          <summary>como sei que a oferta é de verdade?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-answer">antes de postar, o robô compara com o histórico de preço do produto. preço maquiado fica de fora.</p>
+        </details>
+        <details class="faq-item" data-cat="sobre">
+          <summary>por que "dois pila"?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-answer">"pila" é dinheiro em gauchês. "custou dois pila" quer dizer que saiu baratinho, e é isso que a gente procura.</p>
+        </details>
+        <details class="faq-item" data-cat="canais">
+          <summary>qual é um bom grupo de ofertas de tecnologia no whatsapp?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-answer">o dois pila é um grupo de ofertas de tecnologia no whatsapp e no telegram. todo dia ele posta promoções de monitores, placas de vídeo, notebooks, celulares, periféricos e acessórios do mercado livre, da amazon, da kabum e de outras lojas, além de cupons e erros de preço.</p>
+        </details>
+        <details class="faq-item" data-cat="canais">
+          <summary>existe grupo de ofertas de perfumes no whatsapp?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-answer">sim. o dois pila perfumes é um grupo só de ofertas de perfumes importados, nacionais e árabes, com cupons e quedas de preço da amazon, do mercado livre e de lojas de perfumaria.</p>
+        </details>
+        <details class="faq-item" data-cat="canais">
+          <summary>quantas ofertas saem por dia?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-answer">as ofertas saem ao longo do dia, das 7h à meia-noite. erros de preço e cupons relâmpago são postados na hora em que aparecem.</p>
+        </details>
+        <details class="faq-item" data-cat="canais">
+          <summary>o grupo tem conversa ou é só oferta?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <p class="faq-answer">é só oferta. apenas os administradores postam, sem conversa paralela e sem divulgação de outros grupos.</p>
+        </details>
+      </div>
+      <div class="faq-empty mono" id="faq-empty">nenhuma dúvida encontrada com esse termo. tente outra palavra ou clique em "todas".</div>
     </div>
-    <div style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:10px;padding-top:24px;border-top:1px solid #1F2937"><span style="display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;border:1.5px solid #374151;border-radius:999px;padding:7px 14px;color:#F8F6F0"><span style="color:#FACA15">✦</span>Preço conferido no histórico</span><span style="display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;border:1.5px solid #374151;border-radius:999px;padding:7px 14px;color:#F8F6F0"><span style="color:#FACA15">✦</span>100% grátis</span><span style="display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;border:1.5px solid #374151;border-radius:999px;padding:7px 14px;color:#F8F6F0"><span style="color:#FACA15">✦</span>Links oficiais das lojas</span><span style="display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;border:1.5px solid #374151;border-radius:999px;padding:7px 14px;color:#F8F6F0"><span style="color:#FACA15">✦</span>Sem spam, só oferta</span></div>
-    <p style="margin:0;flex-basis:100%;font-size:13px;line-height:1.6;color:#9CA3AF">Alguns links são de afiliado: se você comprar por eles, a loja paga uma pequena comissão ao dois pila e o preço para você continua o mesmo. Preço e estoque são das lojas e podem mudar a qualquer momento. © 2026 dois pila.</p>
+  </div>
+</section>
+
+<!-- 7. FINAL DEAL CARD CTA (WARM CREAM WRAP) -->
+<section class="bg-cream final-cta-wrap" id="final-cta-sec">
+  <div class="container">
+    <div class="final-cta reveal">
+      <div class="final-cta-copy">
+        <span class="mono" style="font-size:11.5px;color:var(--yellow);font-weight:700;letter-spacing:.03em">✦ a única oferta que nunca esgota</span>
+        <h2>a melhor oferta daqui sai de graça.</h2>
+        <div class="final-deal-strip mono">
+          <span style="font-size:13px;color:#DBEAFE;text-decoration:line-through">pagar preço cheio</span>
+          <span style="font-size:22px;font-weight:800;color:var(--yellow)" class="preco">R$ 0,00 /mês</span>
+          <span style="font-size:12px;font-weight:800;background:var(--orange);color:#fff;padding:3px 9px;border-radius:7px">-100% de preço maquiado</span>
+        </div>
+        <div class="final-cta-btns">
+          <a class="btn btn-yellow btn-sheen" href="https://t.me/doispila">entrar no telegram</a>
+          <a class="btn btn-white" href="https://bit.ly/doispila-whats">entrar no whatsapp</a>
+        </div>
+      </div>
+      <img class="final-pilinha" src="pilinha.png" alt="">
+      <img class="final-sticker" src="sticker-piscou-subiu.png" alt="" aria-hidden="true">
+    </div>
+  </div>
+</section>
+
+<!-- 8. ORIGINAL FOOTER: CUPOM FISCAL / NOTINHA CONFERIDA -->
+<footer class="bg-dark-grid site-footer" id="site-footer">
+  <div class="footer-grid">
+    <div class="footer-left">
+      <div class="footer-brand">
+        <img src="logo.png" alt="">
+        <div>
+          <span class="footer-brand-name">dois pila</span>
+          <div class="mono" style="font-size:12.5px;color:#93C5FD;margin-top:3px">cada pila conferido</div>
+        </div>
+      </div>
+
+      <p class="footer-pitch">todos os canais oficiais estão conferidos na notinha ao lado. sem taxa, sem conversa paralela e sem desconto inventado.</p>
+
+      <div class="stamp-action-row">
+        <button class="btn btn-yellow stamp-btn" id="stamp-btn" type="button">carimbar notinha ✓</button>
+        <span class="stamp-counter mono" id="stamp-msg">total da conta: <span class="preco">R$ 0,00</span></span>
+      </div>
+
+      <div class="trust-row mono">
+        <span class="trust-pill"><span style="color:#FACA15">✦</span>preço conferido no histórico</span>
+        <span class="trust-pill"><span style="color:#FACA15">✦</span>100% grátis</span>
+        <span class="trust-pill"><span style="color:#FACA15">✦</span>links oficiais das lojas</span>
+        <span class="trust-pill"><span style="color:#FACA15">✦</span>sem spam, só oferta</span>
+      </div>
+
+      <p class="footer-legal">alguns links são de afiliado: se você comprar por eles, a loja paga uma pequena comissão ao dois pila e o preço para você continua o mesmo. preço e estoque são das lojas e podem mudar a qualquer momento. © 2026 dois pila.</p>
+    </div>
+
+    <div class="receipt-wrap">
+      <div class="receipt-card" aria-label="notinha com links oficiais do dois pila">
+        <div class="receipt-edge receipt-edge-top" aria-hidden="true"></div>
+
+        <div class="receipt-head">
+          <p class="receipt-title mono">*** dois pila · canais oficiais ***</p>
+          <p class="receipt-meta mono">cupom nº 002 · emissão diária · 07h às 00h</p>
+        </div>
+
+        <nav class="receipt-list" aria-label="links oficiais na notinha">
+          <a class="receipt-row" href="https://t.me/doispila">
+            <span class="r-idx mono">01</span>
+            <span class="r-name">telegram</span>
+            <span class="r-handle mono">@doispila</span>
+            <span class="r-dots" aria-hidden="true"></span>
+            <span class="r-val preco">R$ 0,00 ↗</span>
+          </a>
+          <a class="receipt-row" href="https://bit.ly/doispila-whats">
+            <span class="r-idx mono">02</span>
+            <span class="r-name">whats tech</span>
+            <span class="r-handle mono">ofertas do dia</span>
+            <span class="r-dots" aria-hidden="true"></span>
+            <span class="r-val preco">R$ 0,00 ↗</span>
+          </a>
+          <a class="receipt-row" href="https://bit.ly/doispila-perfumes">
+            <span class="r-idx mono">03</span>
+            <span class="r-name">whats perfumes</span>
+            <span class="r-handle mono">importados e árabes</span>
+            <span class="r-dots" aria-hidden="true"></span>
+            <span class="r-val preco">R$ 0,00 ↗</span>
+          </a>
+          <a class="receipt-row" href="https://www.instagram.com/doispilaofertas/">
+            <span class="r-idx mono">04</span>
+            <span class="r-name">instagram</span>
+            <span class="r-handle mono">@doispilaofertas</span>
+            <span class="r-dots" aria-hidden="true"></span>
+            <span class="r-val preco">R$ 0,00 ↗</span>
+          </a>
+          <a class="receipt-row" href="https://www.threads.com/@doispilaofertas">
+            <span class="r-idx mono">05</span>
+            <span class="r-name">threads</span>
+            <span class="r-handle mono">@doispilaofertas</span>
+            <span class="r-dots" aria-hidden="true"></span>
+            <span class="r-val preco">R$ 0,00 ↗</span>
+          </a>
+          <a class="receipt-row" href="https://x.com/doispilaofertas">
+            <span class="r-idx mono">06</span>
+            <span class="r-name">x</span>
+            <span class="r-handle mono">@doispilaofertas</span>
+            <span class="r-dots" aria-hidden="true"></span>
+            <span class="r-val preco">R$ 0,00 ↗</span>
+          </a>
+        </nav>
+
+        <div class="receipt-total mono">
+          <div class="r-tot-line" style="font-size:15px;font-weight:800">
+            <span>total a pagar</span>
+            <span class="preco">R$ 0,00</span>
+          </div>
+          <div class="r-tot-line" style="font-size:12px;color:#047857;font-weight:700">
+            <span>histórico de preço</span>
+            <span>conferido ✓</span>
+          </div>
+        </div>
+
+        <div class="receipt-stamp-zone">
+          <div class="receipt-stamp" id="receipt-stamp" aria-hidden="true">
+            cada pila conferido ✓
+          </div>
+        </div>
+
+        <div class="receipt-barcode-wrap" aria-hidden="true">
+          <div class="receipt-barcode"></div>
+          <span class="mono" style="font-size:10.5px;color:#64748B;letter-spacing:.12em">002 · doispila.me · cada pila conferido</span>
+        </div>
+
+        <div class="receipt-edge receipt-edge-bot" aria-hidden="true"></div>
+      </div>
+    </div>
   </div>
 </footer>
+
+<!-- Sticky Mobile CTA Bar -->
+<div class="mobile-sticky-cta" id="mobile-sticky-cta" aria-label="atalhos rápidos para entrar nos canais">
+  <a class="btn btn-orange btn-sheen" href="https://t.me/doispila">telegram ⚡</a>
+  <a class="btn btn-white" href="https://bit.ly/doispila-whats">whatsapp</a>
 </div>
+
+</div>
+
+<script>
+(function(){
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 1. Sticky header shadow */
+  const header = document.getElementById('site-header');
+  if (header) {
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 18);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* 2. Scroll reveal */
+  const reveals = document.querySelectorAll('.reveal');
+  if (!reduced && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach((el) => io.observe(el));
+  } else {
+    reveals.forEach((el) => el.classList.add('in'));
+  }
+
+  /* 3. Live Hero Flow Diagram + ofertas.json hydration */
+  let deals = [
+    {
+      aba: 'monitor lg', nicho: 'hardware', loja: 'shopee',
+      titulo: 'monitor gamer lg 24" ips 144hz',
+      prova: '↓ menor preço em 90 dias', prova_curta: '✓ menor em 90 dias',
+      preco_antigo: 'R$ 783', preco: 'R$ 430', desconto: '-45%',
+      imagem: 'oferta-monitor.jpg', alt: 'Monitor Gamer LG 24 IPS 144Hz',
+      cta_texto: 'ver no telegram', cta_url: 'https://t.me/doispila',
+      dests: [0, 1]
+    },
+    {
+      aba: 'fone jbl', nicho: 'tecnologia', loja: 'amazon',
+      titulo: 'fone jbl tune 530bt bluetooth',
+      prova: '✓ conferido no histórico', prova_curta: '✓ conferido no histórico',
+      preco_antigo: 'R$ 395', preco: 'R$ 169', desconto: '-57%',
+      imagem: 'oferta-fone.jpg', alt: 'Fone JBL Tune 530BT',
+      cta_texto: 'ver no telegram', cta_url: 'https://t.me/doispila',
+      dests: [0, 1]
+    },
+    {
+      aba: 'perfume', nicho: 'perfumes', loja: 'mercado livre',
+      titulo: 'natura essencial intenso 100ml',
+      prova: '✓ loja oficial verificada', prova_curta: '✓ loja oficial verificada',
+      preco_antigo: 'R$ 278', preco: 'R$ 114', desconto: '-59%',
+      imagem: 'oferta-perfume.webp', alt: 'Natura Essencial Intenso 100ml',
+      cta_texto: 'ver no whatsapp', cta_url: 'https://bit.ly/doispila-perfumes',
+      dests: [2]
+    }
+  ];
+
+  const flowBtns = document.querySelectorAll('[data-flow]');
+  const destCards = document.querySelectorAll('[data-dest]');
+  const hubTitle = document.getElementById('hub-title');
+  const hubOld = document.getElementById('hub-old');
+  const hubNow = document.getElementById('hub-now');
+  const hubVerdict = document.getElementById('hub-verdict');
+  const hubStatus = document.getElementById('hub-status');
+  const flowBoard = document.getElementById('hero-flow');
+  let curFlow = 0;
+  let flowTimer = null;
+
+  function setFlow(idx) {
+    const d = deals[idx];
+    if (!d) return;
+    curFlow = idx;
+    const isPerf = /perfume/i.test(d.nicho || '');
+    const activeDests = d.dests || (isPerf ? [2] : [0, 1]);
+
+    flowBtns.forEach((b, i) => {
+      b.classList.toggle('active', i === idx);
+      b.setAttribute('aria-selected', String(i === idx));
+      const pin = document.getElementById('pin-' + i);
+      if (pin) pin.setAttribute('class', i === idx ? 'pipe-active' : 'pipe-base');
+    });
+
+    destCards.forEach((c, i) => {
+      const hit = activeDests.includes(i);
+      c.classList.toggle('ping', hit);
+      const pout = document.getElementById('pout-' + i);
+      if (pout) pout.setAttribute('class', hit ? 'pipe-out-active' : 'pipe-base');
+    });
+
+    if (hubTitle) hubTitle.textContent = d.titulo;
+    if (hubOld) hubOld.textContent = d.preco_antigo;
+    if (hubNow) hubNow.textContent = d.preco;
+    if (hubVerdict) hubVerdict.textContent = d.prova_curta || d.prova;
+    if (hubStatus) hubStatus.textContent = d.loja + ' · ' + d.desconto;
+  }
+
+  function hydrateDeals(list) {
+    list.slice(0, 3).forEach((o, i) => {
+      const btn = flowBtns[i];
+      if (btn) {
+        const setF = (k, v) => { const el = btn.querySelector('[data-fl="' + k + '"]'); if (el && v) el.textContent = v; };
+        setF('loja', o.loja);
+        setF('desconto', o.desconto);
+        setF('aba', o.aba || o.nicho);
+        setF('preco', o.preco);
+        const im = btn.querySelector('[data-fl="imagem"]');
+        if (im && o.imagem) { im.src = o.imagem; im.alt = o.alt || o.titulo; }
+      }
+      const card = document.querySelector('[data-deal="' + i + '"]');
+      if (card) {
+        const setC = (k, v) => { const el = card.querySelector('[data-f="' + k + '"]'); if (el && v) el.textContent = v; };
+        setC('nicho', o.nicho);
+        setC('loja', o.loja);
+        setC('titulo', o.titulo);
+        setC('prova', o.prova);
+        setC('preco_antigo', o.preco_antigo);
+        setC('preco', o.preco);
+        setC('desconto', o.desconto);
+        const im = card.querySelector('[data-f="imagem"]');
+        if (im && o.imagem) { im.src = o.imagem; im.alt = o.alt || o.titulo; }
+        const cta = card.querySelector('[data-f="cta"]');
+        if (cta) {
+          if (o.cta_texto) cta.textContent = o.cta_texto;
+          if (o.cta_url && /^https:\/\//.test(o.cta_url)) cta.href = o.cta_url;
+        }
+      }
+    });
+  }
+
+  fetch('./ofertas.json')
+    .then((r) => (r.ok ? r.json() : null))
+    .then((data) => {
+      if (data && Array.isArray(data.ofertas) && data.ofertas.length >= 3) {
+        deals = data.ofertas.slice(0, 3);
+        hydrateDeals(deals);
+        setFlow(curFlow);
+      }
+    })
+    .catch(() => {});
+
+  function startFlow() {
+    if (reduced) return;
+    clearInterval(flowTimer);
+    flowTimer = setInterval(() => setFlow((curFlow + 1) % deals.length), 3600);
+  }
+  flowBtns.forEach((b) => b.addEventListener('click', () => { setFlow(Number(b.dataset.flow)); startFlow(); }));
+  if (flowBoard) {
+    flowBoard.addEventListener('mouseenter', () => clearInterval(flowTimer));
+    flowBoard.addEventListener('mouseleave', startFlow);
+  }
+  setFlow(0);
+  startFlow();
+
+  /* 4. Scroll-Storytelling: Como funciona + live vertical rail */
+  const stepBtns = document.querySelectorAll('.como-step');
+  const panels = document.querySelectorAll('[data-panel]');
+  const sdots = document.querySelectorAll('[data-sdot]');
+  const railFill = document.getElementById('como-rail-fill');
+  const stageLabel = document.getElementById('stage-label');
+  const stageNext = document.getElementById('stage-next-btn');
+  const stepNames = ['etapa 01 de 03 · garimpo', 'etapa 02 de 03 · histórico 90 dias', 'etapa 03 de 03 · post pronto'];
+  const railHeights = ['22%', '60%', '96%'];
+  let curStep = 0;
+  let manualUntil = 0;
+
+  function setStep(idx) {
+    curStep = idx;
+    stepBtns.forEach((b, i) => {
+      b.classList.toggle('active', i === idx);
+      b.setAttribute('aria-selected', String(i === idx));
+    });
+    panels.forEach((p, i) => p.classList.toggle('active', i === idx));
+    sdots.forEach((d, i) => d.classList.toggle('active', i === idx));
+    if (stageLabel) stageLabel.textContent = stepNames[idx];
+    if (railFill) railFill.style.height = railHeights[idx];
+  }
+  stepBtns.forEach((b) => b.addEventListener('click', () => { manualUntil = Date.now() + 6000; setStep(Number(b.dataset.step)); }));
+  if (stageNext) stageNext.addEventListener('click', () => { manualUntil = Date.now() + 6000; setStep((curStep + 1) % stepBtns.length); });
+  if (!reduced && 'IntersectionObserver' in window) {
+    const stepIo = new IntersectionObserver((entries) => {
+      if (window.innerWidth <= 1060 || Date.now() < manualUntil) return;
+      entries.forEach((e) => { if (e.isIntersecting) setStep(Number(e.target.dataset.step)); });
+    }, { rootMargin: '-32% 0px -46% 0px', threshold: 0.15 });
+    stepBtns.forEach((b) => stepIo.observe(b));
+  }
+
+  /* 5. Interactive Savings Simulator ("Na ponta do lápis") */
+  const simChips = document.querySelectorAll('.sim-chip');
+  const simFullTxt = document.getElementById('sim-full-txt');
+  const simDealTxt = document.getElementById('sim-deal-txt');
+  const simDealBar = document.getElementById('sim-deal-bar');
+  const simFullBar = document.getElementById('sim-full-bar');
+  const simCount = document.getElementById('sim-items-count');
+  const simSaveTxt = document.getElementById('sim-save-txt');
+  const simSaveSub = document.getElementById('sim-save-sub');
+  const btnAll = document.getElementById('sim-all');
+  const btnReset = document.getElementById('sim-reset');
+
+  const fmtBRL = (n) => 'R$ ' + Math.round(n).toLocaleString('pt-BR');
+
+  function updateSim() {
+    let full = 0, deal = 0, count = 0;
+    simChips.forEach((c) => {
+      if (c.getAttribute('aria-pressed') === 'true') {
+        full += Number(c.dataset.full || 0);
+        deal += Number(c.dataset.deal || 0);
+        count++;
+      }
+    });
+    const save = Math.max(0, full - deal);
+    const pct = full > 0 ? Math.round((save / full) * 100) : 0;
+    const dealRatio = full > 0 ? Math.max(8, Math.round((deal / full) * 100)) : 0;
+
+    if (simFullTxt) simFullTxt.textContent = fmtBRL(full);
+    if (simDealTxt) simDealTxt.textContent = fmtBRL(deal);
+    if (simFullBar) simFullBar.style.width = count > 0 ? '100%' : '0%';
+    if (simDealBar) simDealBar.style.width = dealRatio + '%';
+    if (simCount) simCount.textContent = count === 0 ? 'selecione pelo menos 1 item acima' : 'com ' + count + (count === 1 ? ' item selecionado' : ' itens selecionados');
+    if (simSaveTxt) simSaveTxt.textContent = count === 0 ? 'R$ 0 no seu bolso' : fmtBRL(save) + ' no seu bolso';
+    if (simSaveSub) simSaveSub.textContent = count === 0 ? 'clique nos produtos acima para calcular a diferença real.' : pct + '% a menos pagando pelos mesmos produtos, sem pagar nada pelo canal.';
+  }
+
+  simChips.forEach((c) => {
+    c.addEventListener('click', () => {
+      const cur = c.getAttribute('aria-pressed') === 'true';
+      c.setAttribute('aria-pressed', String(!cur));
+      updateSim();
+    });
+  });
+  if (btnAll) btnAll.addEventListener('click', () => { simChips.forEach((c) => c.setAttribute('aria-pressed', 'true')); updateSim(); });
+  if (btnReset) btnReset.addEventListener('click', () => { simChips.forEach((c, i) => c.setAttribute('aria-pressed', String(i < 3))); updateSim(); });
+  updateSim();
+
+  /* 6. FAQ filter & live search */
+  const faqPills = document.querySelectorAll('.faq-pill');
+  const faqInput = document.getElementById('faq-search');
+  const faqItems = document.querySelectorAll('.faq-item');
+  const faqEmpty = document.getElementById('faq-empty');
+  let activeCat = 'todas';
+
+  function filterFaq() {
+    const q = (faqInput ? faqInput.value : '').trim().toLowerCase();
+    let visible = 0;
+    faqItems.forEach((item) => {
+      const show = (activeCat === 'todas' || item.dataset.cat === activeCat) && (!q || item.textContent.toLowerCase().includes(q));
+      item.classList.toggle('faq-hidden', !show);
+      if (show) visible++;
+    });
+    if (faqEmpty) faqEmpty.style.display = visible === 0 ? 'block' : 'none';
+  }
+  faqPills.forEach((p) => p.addEventListener('click', () => {
+    activeCat = p.dataset.cat;
+    faqPills.forEach((x) => x.setAttribute('aria-pressed', String(x === p)));
+    filterFaq();
+  }));
+  if (faqInput) faqInput.addEventListener('input', filterFaq);
+
+  /* 7. Interactive footer receipt stamp */
+  const stampBtn = document.getElementById('stamp-btn');
+  const stampEl = document.getElementById('receipt-stamp');
+  const stampMsg = document.getElementById('stamp-msg');
+  const stampPhrases = [
+    'carimbado! cada pila conferido',
+    'aprovado pelo pilinha · R$ 0,00',
+    'notinha conferida, sem preço maquiado',
+    'tá valendo! escolhe o canal ao lado'
+  ];
+  let stampCount = 0;
+  if (stampBtn && stampEl) {
+    stampBtn.addEventListener('click', () => {
+      stampEl.classList.remove('thump');
+      void stampEl.offsetWidth;
+      stampEl.classList.add('thump');
+      if (stampMsg) stampMsg.textContent = stampPhrases[stampCount % stampPhrases.length];
+      stampCount++;
+    });
+  }
+
+  /* 8. Sticky mobile CTA bar */
+  const stickyBar = document.getElementById('mobile-sticky-cta');
+  const heroSec = document.getElementById('topo');
+  const finalSec = document.getElementById('final-cta-sec');
+  const footerSec = document.getElementById('site-footer');
+  if (stickyBar && heroSec && 'IntersectionObserver' in window) {
+    let heroVis = true, endVis = false;
+    const syncBar = () => stickyBar.classList.toggle('show', !heroVis && !endVis);
+    new IntersectionObserver((es) => { heroVis = es[0].isIntersecting; syncBar(); }, { threshold: 0.15 }).observe(heroSec);
+    const endIo = new IntersectionObserver((es) => { endVis = es.some((e) => e.isIntersecting); syncBar(); }, { threshold: 0.05 });
+    if (finalSec) endIo.observe(finalSec);
+    if (footerSec) endIo.observe(footerSec);
+  }
+})();
+</script>
 
 </body>
 </html>
