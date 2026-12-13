@@ -2723,11 +2723,55 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{
     });
   }
 
-  fetch('./ofertas.json')
+  /* Ofertas ao vivo: o que o dois pila postou nas ultimas horas (feed do bot).
+     Sem resposta (PC desligado, por exemplo), fica com o ofertas.json. */
+  const LOJAS = { amazon: 'amazon', mercadolivre: 'mercado livre', shopee: 'shopee', aliexpress: 'aliexpress', kabum: 'kabum', acer: 'acer', magalu: 'magalu' };
+  const reais = (n) => 'R$ ' + Math.round(Number(n)).toLocaleString('pt-BR');
+  const curto = (t, max) => {
+    const limpo = String(t || '').replace(/\s+/g, ' ').trim().toLowerCase();
+    if (limpo.length <= max) return limpo;
+    return limpo.slice(0, max).replace(/[,\s-]+\S*$/, '').trim();
+  };
+  function ofertaDoFeed(o) {
+    const perfume = (o.nichos || []).includes('perfumes');
+    const pct = o.desconto_pct || (o.preco_antigo ? Math.round((1 - o.preco / o.preco_antigo) * 100) : 0);
+    return {
+      aba: curto(o.titulo, 14),
+      nicho: perfume ? 'perfumes' : 'tecnologia',
+      loja: LOJAS[o.loja] || o.loja,
+      titulo: curto(o.titulo, 44),
+      prova: o.cupom ? '🏷️ cupom ' + o.cupom : '✓ preço conferido hoje',
+      prova_curta: '✓ preço conferido hoje',
+      preco_antigo: o.preco_antigo ? reais(o.preco_antigo) : ' ',
+      preco: reais(o.preco),
+      desconto: pct > 0 ? '-' + pct + '%' : 'hoje',
+      imagem: o.imagem,
+      alt: o.titulo,
+      cta_texto: 'ver oferta',
+      cta_url: o.link,
+      dests: perfume ? [2] : [0, 1]
+    };
+  }
+  function escolherTres(lista) {
+    const comFoto = lista.filter((o) => o.imagem && /^https:\/\//.test(o.link || ''));
+    const perfume = comFoto.find((o) => (o.nichos || []).includes('perfumes'));
+    const tech = comFoto.filter((o) => !(o.nichos || []).includes('perfumes')).slice(0, perfume ? 2 : 3);
+    const tres = perfume ? [...tech, perfume] : tech;
+    return tres.length === 3 ? tres.map(ofertaDoFeed) : null;
+  }
+  function usarArquivo() {
+    return fetch('./ofertas.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => (data && Array.isArray(data.ofertas) && data.ofertas.length >= 3 ? data.ofertas.slice(0, 3) : null));
+  }
+  fetch('https://ir.doispila.me/l/feed?canal=landing', { cache: 'no-store' })
     .then((r) => (r.ok ? r.json() : null))
-    .then((data) => {
-      if (data && Array.isArray(data.ofertas) && data.ofertas.length >= 3) {
-        deals = data.ofertas.slice(0, 3);
+    .then((data) => (data && Array.isArray(data.ofertas) ? escolherTres(data.ofertas) : null))
+    .catch(() => null)
+    .then((vivas) => vivas || usarArquivo())
+    .then((lista) => {
+      if (lista) {
+        deals = lista;
         hydrateDeals(deals);
         setFlow(curFlow);
       }
